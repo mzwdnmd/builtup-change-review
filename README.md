@@ -6,13 +6,13 @@ Compare three annual land-cover maps with dated Sentinel-2 images. Prioritize co
 
 In the Austin example, excluding single-pixel patches reduces the queue from **98 to 18** and hides **7.20 ha** of candidate change. Try it before choosing a minimum mapping unit.
 
-[Download the offline viewer](https://raw.githubusercontent.com/mzwdnmd/builtup-change-review/main/demo/index.html) · [Open in Colab](https://colab.research.google.com/github/mzwdnmd/builtup-change-review/blob/main/notebooks/Builtup_Review_1.0.ipynb) · [63-second demo](docs/Builtup_Review_1.0.mp4) · [English field briefs](docs/Field_Briefs_1.0.pdf) · [Colab notebook](notebooks/Builtup_Review_1.0.ipynb) · [中文上手](docs/zh.md)
+**[Try the live demo](https://mzwdnmd.github.io/builtup-change-review/)** · [Download v1.0.0 (ZIP)](https://github.com/mzwdnmd/builtup-change-review/archive/refs/tags/v1.0.0.zip) · [Open in Colab](https://colab.research.google.com/github/mzwdnmd/builtup-change-review/blob/main/notebooks/Builtup_Review_1.0.ipynb) · [63-second demo](docs/Builtup_Review_1.0.mp4) · [English field briefs](docs/Field_Briefs_1.0.pdf) · [Colab notebook](notebooks/Builtup_Review_1.0.ipynb) · [中文上手](docs/zh.md)
 
 ![Reviewing an ambiguous two-cell patch with three dated image chips](docs/preview.png)
 
 ## Try it without an account
 
-Download the repository ZIP, extract it and open **[demo/index.html](demo/index.html)** in a browser. GitHub's file preview displays HTML source.
+Open the [live viewer](https://mzwdnmd.github.io/builtup-change-review/) in a browser. For offline use, extract the [release ZIP](https://github.com/mzwdnmd/builtup-change-review/archive/refs/tags/v1.0.0.zip) and open `demo/index.html`.
 
 1. Inspect Austin **P070**. Both cells switched from pasture/hay to low-intensity development in 2023. Only one retained the label in 2024. Switch between NLCD and Sentinel-2. Record which dated observation would resolve the uncertainty.
 2. Choose Aurora. Compare exceptions-first ordering with CNN ranking. A score helps set inspection order. It carries no calibrated probability or construction verdict.
