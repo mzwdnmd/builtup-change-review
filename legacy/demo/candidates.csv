@@ -1,0 +1,4 @@
+patch_id,flag,pixels,area_ha,repeated_px,reversed_px,unknown_px,t2_valid_pct,synthetic
+P001,REPEATED,12,1.08,12,0,0,100.0,True
+P002,REVERSED,12,1.08,0,12,0,100.0,True
+P003,NO_FOLLOWUP,12,1.08,0,0,12,0.0,True

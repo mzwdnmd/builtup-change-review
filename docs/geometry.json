@@ -1,0 +1,43 @@
+{
+  "qgis": "3.40.6-Bratislava",
+  "austin": {
+    "patches": 98,
+    "pixels": 143,
+    "max_sym_difference_m2": 0.018501,
+    "max_area_error_m2": 0.004635,
+    "tolerance_m2": 0.5,
+    "result": "PASS"
+  },
+  "aurora": {
+    "patches": 192,
+    "pixels": 864,
+    "max_sym_difference_m2": 0.156431,
+    "max_area_error_m2": 0.019989,
+    "tolerance_m2": 0.5,
+    "result": "PASS"
+  },
+  "austin-open": {
+    "patches": 225,
+    "pixels": 425,
+    "max_sym_difference_m2": 0.026202,
+    "max_area_error_m2": 0.007277,
+    "tolerance_m2": 0.5,
+    "result": "PASS"
+  },
+  "aurora-open": {
+    "patches": 199,
+    "pixels": 1403,
+    "max_sym_difference_m2": 0.276736,
+    "max_area_error_m2": 0.017806,
+    "tolerance_m2": 0.5,
+    "result": "PASS"
+  },
+  "austin-prior": {
+    "patches": 236,
+    "pixels": 743,
+    "max_sym_difference_m2": 0.050946,
+    "max_area_error_m2": 0.01259,
+    "tolerance_m2": 0.5,
+    "result": "PASS"
+  }
+}

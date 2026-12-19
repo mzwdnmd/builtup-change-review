@@ -1,0 +1,32 @@
+{
+  "synthetic": true,
+  "input_sha256": [
+    "e4bec19c6f23ee169d98424527ebf54d8cb3d6fc3db291544e0e6882017220b2",
+    "809945fbfd2359d4b1acecbd32066db380a3317ee242e70aca80e12af60af13f",
+    "309278ff42b9307aa876889c728fc30f374726e3438ad4d8cac86333841df4ea"
+  ],
+  "band_values": {
+    "other": 0,
+    "target": 1,
+    "unknown": 255
+  },
+  "crs": "EPSG:5070",
+  "grid": [
+    0.0,
+    30.0,
+    0.0,
+    1500000.0,
+    0.0,
+    -30.0
+  ],
+  "shape": [
+    29,
+    72
+  ],
+  "connectivity": 4,
+  "valid_pair_px": 2088,
+  "excluded_pair_px": 0,
+  "candidates": 3,
+  "scope": "T0=0 and T1=1. T2 is follow-up evidence only.",
+  "gdal": "3.10.3"
+}

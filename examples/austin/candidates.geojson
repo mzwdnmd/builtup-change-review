@@ -1,0 +1,4691 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P001",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6049176,
+        "lat": 30.2715503,
+        "transitions": "71>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.87398,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.605076351,
+              30.271683094
+            ],
+            [
+              -97.605071077,
+              30.271412956
+            ],
+            [
+              -97.604758836,
+              30.271417518
+            ],
+            [
+              -97.604764109,
+              30.271687657
+            ],
+            [
+              -97.605076351,
+              30.271683094
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P002",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5958521,
+        "lat": 30.271142,
+        "transitions": "71>23>23 (1)",
+        "edge": false,
+        "cnn_score": 0.94766,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.596010811,
+              30.271274769
+            ],
+            [
+              -97.596005567,
+              30.271004629
+            ],
+            [
+              -97.595693326,
+              30.271009166
+            ],
+            [
+              -97.59569857,
+              30.271279306
+            ],
+            [
+              -97.596010811,
+              30.271274769
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P003",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5895707,
+        "lat": 30.2693415,
+        "transitions": "11>22>22 (1)",
+        "edge": false,
+        "cnn_score": null,
+        "scored_px": 0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.589729406,
+              30.269474354
+            ],
+            [
+              -97.589724182,
+              30.269204213
+            ],
+            [
+              -97.589411948,
+              30.269208731
+            ],
+            [
+              -97.589417171,
+              30.269478872
+            ],
+            [
+              -97.589729406,
+              30.269474354
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P004",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.55179,
+        "lat": 30.2698818,
+        "transitions": "81>22>23 (1)",
+        "edge": false,
+        "cnn_score": 0.94547,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.551948708,
+              30.270014701
+            ],
+            [
+              -97.551943608,
+              30.269744558
+            ],
+            [
+              -97.55163137,
+              30.26974897
+            ],
+            [
+              -97.551636469,
+              30.270019112
+            ],
+            [
+              -97.551948708,
+              30.270014701
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P005",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6064102,
+        "lat": 30.2680157,
+        "transitions": "52>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.03583,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.606568936,
+              30.268148451
+            ],
+            [
+              -97.606563658,
+              30.26787831
+            ],
+            [
+              -97.606251429,
+              30.267882877
+            ],
+            [
+              -97.606256707,
+              30.268153018
+            ],
+            [
+              -97.606568936,
+              30.268148451
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P006",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6091621,
+        "lat": 30.265003,
+        "transitions": "71>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.03022,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.609320831,
+              30.265135752
+            ],
+            [
+              -97.609315543,
+              30.264865609
+            ],
+            [
+              -97.609003326,
+              30.264870184
+            ],
+            [
+              -97.609008613,
+              30.265140326
+            ],
+            [
+              -97.609320831,
+              30.265135752
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P007",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5638543,
+        "lat": 30.2637659,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.93816,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.564012951,
+              30.263898799
+            ],
+            [
+              -97.564007812,
+              30.263628653
+            ],
+            [
+              -97.563695598,
+              30.263633099
+            ],
+            [
+              -97.563700736,
+              30.263903244
+            ],
+            [
+              -97.564012951,
+              30.263898799
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P008",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5809793,
+        "lat": 30.2610888,
+        "transitions": "71>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.41034,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.581137989,
+              30.261221599
+            ],
+            [
+              -97.581132794,
+              30.260951453
+            ],
+            [
+              -97.580820591,
+              30.260955947
+            ],
+            [
+              -97.580825784,
+              30.261226094
+            ],
+            [
+              -97.581137989,
+              30.261221599
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P009",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5884252,
+        "lat": 30.2585493,
+        "transitions": "71>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.00474,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.588583907,
+              30.258682143
+            ],
+            [
+              -97.588578688,
+              30.258411996
+            ],
+            [
+              -97.588266495,
+              30.258416512
+            ],
+            [
+              -97.588271713,
+              30.258686659
+            ],
+            [
+              -97.588583907,
+              30.258682143
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P010",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5402812,
+        "lat": 30.2557223,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.96748,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.540439804,
+              30.255855166
+            ],
+            [
+              -97.540434743,
+              30.255585015
+            ],
+            [
+              -97.540122558,
+              30.255589394
+            ],
+            [
+              -97.540127618,
+              30.255859545
+            ],
+            [
+              -97.540439804,
+              30.255855166
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P011",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5858234,
+        "lat": 30.2531824,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.97632,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.58598214,
+              30.253315265
+            ],
+            [
+              -97.58597693,
+              30.253045114
+            ],
+            [
+              -97.585664757,
+              30.253049623
+            ],
+            [
+              -97.585669966,
+              30.253319774
+            ],
+            [
+              -97.58598214,
+              30.253315265
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P012",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5963639,
+        "lat": 30.2492465,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.48191,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.596522607,
+              30.249379332
+            ],
+            [
+              -97.596517362,
+              30.24910918
+            ],
+            [
+              -97.596205205,
+              30.249113718
+            ],
+            [
+              -97.596210448,
+              30.24938387
+            ],
+            [
+              -97.596522607,
+              30.249379332
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P013",
+        "flag": "REPEATED",
+        "pixels": 2,
+        "area_ha": 0.18,
+        "repeated_px": 2,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5803299,
+        "lat": 30.2354264,
+        "transitions": "81>22>22 (1) | 82>23>23 (1)",
+        "edge": false,
+        "cnn_score": 0.02615,
+        "scored_px": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.580644632,
+              30.235556995
+            ],
+            [
+              -97.58063944,
+              30.235286833
+            ],
+            [
+              -97.580015228,
+              30.235295819
+            ],
+            [
+              -97.580020418,
+              30.235565981
+            ],
+            [
+              -97.580644632,
+              30.235556995
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P014",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5683138,
+        "lat": 30.2355987,
+        "transitions": "82>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.00738,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.568472438,
+              30.235731581
+            ],
+            [
+              -97.568467286,
+              30.235461419
+            ],
+            [
+              -97.568155179,
+              30.235465878
+            ],
+            [
+              -97.56816033,
+              30.23573604
+            ],
+            [
+              -97.568472438,
+              30.235731581
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P015",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5686105,
+        "lat": 30.2347838,
+        "transitions": "82>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.3409,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.568769088,
+              30.234916636
+            ],
+            [
+              -97.568763935,
+              30.234646473
+            ],
+            [
+              -97.568451831,
+              30.234650933
+            ],
+            [
+              -97.568456983,
+              30.234921095
+            ],
+            [
+              -97.568769088,
+              30.234916636
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P016",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5689174,
+        "lat": 30.2345092,
+        "transitions": "82>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.87506,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.56907604,
+              30.234642013
+            ],
+            [
+              -97.569070886,
+              30.23437185
+            ],
+            [
+              -97.568758783,
+              30.234376311
+            ],
+            [
+              -97.568763935,
+              30.234646473
+            ],
+            [
+              -97.56907604,
+              30.234642013
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P017",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5673414,
+        "lat": 30.233721,
+        "transitions": "82>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.68448,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.567500074,
+              30.233853818
+            ],
+            [
+              -97.567494926,
+              30.233583655
+            ],
+            [
+              -97.567182825,
+              30.233588112
+            ],
+            [
+              -97.567187973,
+              30.233858275
+            ],
+            [
+              -97.567500074,
+              30.233853818
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P019",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5847982,
+        "lat": 30.2323894,
+        "transitions": "82>23>23 (1)",
+        "edge": false,
+        "cnn_score": 0.9249,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.584956861,
+              30.232522211
+            ],
+            [
+              -97.584951655,
+              30.232252048
+            ],
+            [
+              -97.584639561,
+              30.232256554
+            ],
+            [
+              -97.584644766,
+              30.232526717
+            ],
+            [
+              -97.584956861,
+              30.232522211
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P018",
+        "flag": "REPEATED",
+        "pixels": 2,
+        "area_ha": 0.18,
+        "repeated_px": 2,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6125718,
+        "lat": 30.2318498,
+        "transitions": "81>22>22 (1) | 82>22>22 (1)",
+        "edge": true,
+        "cnn_score": 0.86378,
+        "scored_px": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.61273319,
+              30.232117647
+            ],
+            [
+              -97.612722597,
+              30.231577323
+            ],
+            [
+              -97.612410507,
+              30.231581908
+            ],
+            [
+              -97.612421098,
+              30.232122232
+            ],
+            [
+              -97.61273319,
+              30.232117647
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P020",
+        "flag": "REPEATED",
+        "pixels": 5,
+        "area_ha": 0.45,
+        "repeated_px": 5,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6083507,
+        "lat": 30.2315063,
+        "transitions": "71>22>22 (1) | 71>22>23 (1) | 81>22>22 (2) | 81>22>23 (1)",
+        "edge": false,
+        "cnn_score": 0.94917,
+        "scored_px": 5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.608665424,
+              30.231636855
+            ],
+            [
+              -97.608654857,
+              30.23109653
+            ],
+            [
+              -97.607718592,
+              30.231110247
+            ],
+            [
+              -97.607723872,
+              30.231380409
+            ],
+            [
+              -97.608035962,
+              30.231375838
+            ],
+            [
+              -97.608041243,
+              30.231646
+            ],
+            [
+              -97.608665424,
+              30.231636855
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P021",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6091256,
+        "lat": 30.2312247,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.99357,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.609284319,
+              30.231357543
+            ],
+            [
+              -97.609279034,
+              30.231087381
+            ],
+            [
+              -97.608966946,
+              30.231091956
+            ],
+            [
+              -97.60897223,
+              30.231362118
+            ],
+            [
+              -97.609284319,
+              30.231357543
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P022",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6106808,
+        "lat": 30.2309317,
+        "transitions": "82>22>22 (1)",
+        "edge": false,
+        "cnn_score": null,
+        "scored_px": 0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.610839475,
+              30.231064493
+            ],
+            [
+              -97.610834185,
+              30.230794331
+            ],
+            [
+              -97.610522098,
+              30.23079891
+            ],
+            [
+              -97.610527387,
+              30.231069073
+            ],
+            [
+              -97.610839475,
+              30.231064493
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P023",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6050632,
+        "lat": 30.231014,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.81481,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.605221883,
+              30.231146785
+            ],
+            [
+              -97.605216611,
+              30.230876622
+            ],
+            [
+              -97.604904523,
+              30.230881186
+            ],
+            [
+              -97.604909794,
+              30.231151349
+            ],
+            [
+              -97.605221883,
+              30.231146785
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P024",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5835238,
+        "lat": 30.2310566,
+        "transitions": "82>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.88154,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.583682473,
+              30.231189412
+            ],
+            [
+              -97.583677272,
+              30.230919248
+            ],
+            [
+              -97.583365183,
+              30.23092375
+            ],
+            [
+              -97.583370383,
+              30.231193914
+            ],
+            [
+              -97.583682473,
+              30.231189412
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P025",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6116065,
+        "lat": 30.2303776,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.12525,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.611765152,
+              30.230510425
+            ],
+            [
+              -97.611759859,
+              30.230240262
+            ],
+            [
+              -97.611447774,
+              30.230244844
+            ],
+            [
+              -97.611453066,
+              30.230515007
+            ],
+            [
+              -97.611765152,
+              30.230510425
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P026",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5869255,
+        "lat": 30.229386,
+        "transitions": "82>23>23 (1)",
+        "edge": false,
+        "cnn_score": 0.87139,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.587084188,
+              30.229518845
+            ],
+            [
+              -97.587078975,
+              30.22924868
+            ],
+            [
+              -97.586766893,
+              30.229253192
+            ],
+            [
+              -97.586772104,
+              30.229523357
+            ],
+            [
+              -97.587084188,
+              30.229518845
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P028",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5831805,
+        "lat": 30.2294401,
+        "transitions": "82>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.01071,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.583339182,
+              30.229572928
+            ],
+            [
+              -97.583333982,
+              30.229302763
+            ],
+            [
+              -97.583021899,
+              30.229307265
+            ],
+            [
+              -97.583027098,
+              30.229577429
+            ],
+            [
+              -97.583339182,
+              30.229572928
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P029",
+        "flag": "REPEATED",
+        "pixels": 3,
+        "area_ha": 0.27,
+        "repeated_px": 3,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5859841,
+        "lat": 30.2291294,
+        "transitions": "82>23>23 (3)",
+        "edge": false,
+        "cnn_score": 0.93782,
+        "scored_px": 3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.58645481,
+              30.229257703
+            ],
+            [
+              -97.5864496,
+              30.228987538
+            ],
+            [
+              -97.585513355,
+              30.229001066
+            ],
+            [
+              -97.585518562,
+              30.229271231
+            ],
+            [
+              -97.58645481,
+              30.229257703
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P027",
+        "flag": "REPEATED",
+        "pixels": 5,
+        "area_ha": 0.45,
+        "repeated_px": 5,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5837995,
+        "lat": 30.2291609,
+        "transitions": "82>22>22 (1) | 82>23>23 (4)",
+        "edge": false,
+        "cnn_score": 0.86949,
+        "scored_px": 5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.58396335,
+              30.229563923
+            ],
+            [
+              -97.583958148,
+              30.229293758
+            ],
+            [
+              -97.584270231,
+              30.229289255
+            ],
+            [
+              -97.584259824,
+              30.228748925
+            ],
+            [
+              -97.583947744,
+              30.228753428
+            ],
+            [
+              -97.583952946,
+              30.229023594
+            ],
+            [
+              -97.583328782,
+              30.229032598
+            ],
+            [
+              -97.583333982,
+              30.229302763
+            ],
+            [
+              -97.583646065,
+              30.229298261
+            ],
+            [
+              -97.583651266,
+              30.229568426
+            ],
+            [
+              -97.58396335,
+              30.229563923
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P030",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5550673,
+        "lat": 30.2284908,
+        "transitions": "82>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.57906,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.555225944,
+              30.228623648
+            ],
+            [
+              -97.555220836,
+              30.228353482
+            ],
+            [
+              -97.554908755,
+              30.228357903
+            ],
+            [
+              -97.554913862,
+              30.22862807
+            ],
+            [
+              -97.555225944,
+              30.228623648
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P031",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5538139,
+        "lat": 30.2282383,
+        "transitions": "82>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.64783,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.553972512,
+              30.228371161
+            ],
+            [
+              -97.553967408,
+              30.228100994
+            ],
+            [
+              -97.553655328,
+              30.228105412
+            ],
+            [
+              -97.553660431,
+              30.228375579
+            ],
+            [
+              -97.553972512,
+              30.228371161
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P032",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6059098,
+        "lat": 30.2264075,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.94845,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.606068477,
+              30.226540301
+            ],
+            [
+              -97.606063202,
+              30.226270135
+            ],
+            [
+              -97.605751132,
+              30.226274701
+            ],
+            [
+              -97.605756406,
+              30.226544866
+            ],
+            [
+              -97.606068477,
+              30.226540301
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P033",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6049156,
+        "lat": 30.2234494,
+        "transitions": "31>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.99326,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.605074279,
+              30.223582165
+            ],
+            [
+              -97.605069008,
+              30.223311998
+            ],
+            [
+              -97.604756949,
+              30.223316561
+            ],
+            [
+              -97.604762219,
+              30.223586728
+            ],
+            [
+              -97.605074279,
+              30.223582165
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P034",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5609149,
+        "lat": 30.2240839,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.91307,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.561073464,
+              30.224216793
+            ],
+            [
+              -97.561068337,
+              30.223946624
+            ],
+            [
+              -97.560756274,
+              30.223951062
+            ],
+            [
+              -97.560761399,
+              30.224221231
+            ],
+            [
+              -97.561073464,
+              30.224216793
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P035",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6089513,
+        "lat": 30.2223093,
+        "transitions": "31>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.94115,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.60910992,
+              30.222442096
+            ],
+            [
+              -97.609104636,
+              30.222171928
+            ],
+            [
+              -97.608792581,
+              30.222176503
+            ],
+            [
+              -97.608797864,
+              30.22244667
+            ],
+            [
+              -97.60910992,
+              30.222442096
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P036",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6076925,
+        "lat": 30.2217873,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.99132,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.607851137,
+              30.221920053
+            ],
+            [
+              -97.607845857,
+              30.221649885
+            ],
+            [
+              -97.607533805,
+              30.221654455
+            ],
+            [
+              -97.607539084,
+              30.221924624
+            ],
+            [
+              -97.607851137,
+              30.221920053
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P037",
+        "flag": "REPEATED",
+        "pixels": 14,
+        "area_ha": 1.26,
+        "repeated_px": 14,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6106279,
+        "lat": 30.2202579,
+        "transitions": "52>22>22 (3) | 71>22>22 (1) | 81>22>22 (6) | 90>22>22 (3) | 95>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.82778,
+        "scored_px": 14
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.611267851,
+              30.221059209
+            ],
+            [
+              -97.61126256,
+              30.220789041
+            ],
+            [
+              -97.610950511,
+              30.220793622
+            ],
+            [
+              -97.61093464,
+              30.219983115
+            ],
+            [
+              -97.610622594,
+              30.219987695
+            ],
+            [
+              -97.610612016,
+              30.219447356
+            ],
+            [
+              -97.609051795,
+              30.219470241
+            ],
+            [
+              -97.609057079,
+              30.219740411
+            ],
+            [
+              -97.609993215,
+              30.219726682
+            ],
+            [
+              -97.609998502,
+              30.219996852
+            ],
+            [
+              -97.610310548,
+              30.219992274
+            ],
+            [
+              -97.610321124,
+              30.220532611
+            ],
+            [
+              -97.610633173,
+              30.220528033
+            ],
+            [
+              -97.610643751,
+              30.22106837
+            ],
+            [
+              -97.611267851,
+              30.221059209
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P038",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5012311,
+        "lat": 30.2205926,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.81646,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.501389568,
+              30.220725577
+            ],
+            [
+              -97.501384638,
+              30.220455403
+            ],
+            [
+              -97.501072584,
+              30.220459672
+            ],
+            [
+              -97.501077514,
+              30.220729846
+            ],
+            [
+              -97.501389568,
+              30.220725577
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P039",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5439264,
+        "lat": 30.2170276,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.86458,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.544084997,
+              30.217160534
+            ],
+            [
+              -97.544079926,
+              30.21689036
+            ],
+            [
+              -97.543767888,
+              30.21689475
+            ],
+            [
+              -97.543772958,
+              30.217164924
+            ],
+            [
+              -97.544084997,
+              30.217160534
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P040",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5554876,
+        "lat": 30.2011899,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.91498,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.555646172,
+              30.201322738
+            ],
+            [
+              -97.555641065,
+              30.201052555
+            ],
+            [
+              -97.555329087,
+              30.201056978
+            ],
+            [
+              -97.555334194,
+              30.201327161
+            ],
+            [
+              -97.555646172,
+              30.201322738
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P041",
+        "flag": "REPEATED",
+        "pixels": 3,
+        "area_ha": 0.27,
+        "repeated_px": 3,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5927574,
+        "lat": 30.1920069,
+        "transitions": "52>23>23 (1) | 81>22>23 (1) | 81>23>23 (1)",
+        "edge": false,
+        "cnn_score": 0.98846,
+        "scored_px": 3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.593227927,
+              30.192135159
+            ],
+            [
+              -97.593222697,
+              30.191864973
+            ],
+            [
+              -97.592286875,
+              30.191878559
+            ],
+            [
+              -97.592292102,
+              30.192148746
+            ],
+            [
+              -97.593227927,
+              30.192135159
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P042",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5927469,
+        "lat": 30.1914665,
+        "transitions": "81>23>23 (1)",
+        "edge": false,
+        "cnn_score": 0.96684,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.592905527,
+              30.191599316
+            ],
+            [
+              -97.592900298,
+              30.191329129
+            ],
+            [
+              -97.59258836,
+              30.191333658
+            ],
+            [
+              -97.592593588,
+              30.191603844
+            ],
+            [
+              -97.592905527,
+              30.191599316
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P043",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5160089,
+        "lat": 30.1925537,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.00197,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.516167385,
+              30.192686657
+            ],
+            [
+              -97.516162407,
+              30.192416467
+            ],
+            [
+              -97.515850461,
+              30.192420778
+            ],
+            [
+              -97.515855437,
+              30.192690968
+            ],
+            [
+              -97.516167385,
+              30.192686657
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P044",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5649688,
+        "lat": 30.1910555,
+        "transitions": "52>22>23 (1)",
+        "edge": false,
+        "cnn_score": 0.99162,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.565127362,
+              30.191188336
+            ],
+            [
+              -97.565122224,
+              30.190918147
+            ],
+            [
+              -97.564810285,
+              30.190922597
+            ],
+            [
+              -97.564815422,
+              30.191192785
+            ],
+            [
+              -97.565127362,
+              30.191188336
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P045",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5646517,
+        "lat": 30.1907897,
+        "transitions": "52>22>23 (1)",
+        "edge": false,
+        "cnn_score": 0.99356,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.564810285,
+              30.190922597
+            ],
+            [
+              -97.564805148,
+              30.190652408
+            ],
+            [
+              -97.564493211,
+              30.190656857
+            ],
+            [
+              -97.564498347,
+              30.190927046
+            ],
+            [
+              -97.564810285,
+              30.190922597
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P046",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5908492,
+        "lat": 30.1901427,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.96603,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.591007775,
+              30.190275539
+            ],
+            [
+              -97.591002553,
+              30.190005351
+            ],
+            [
+              -97.590690619,
+              30.190009874
+            ],
+            [
+              -97.590695841,
+              30.190280062
+            ],
+            [
+              -97.591007775,
+              30.190275539
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P047",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5640227,
+        "lat": 30.1905284,
+        "transitions": "52>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.74318,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.564181273,
+              30.190661305
+            ],
+            [
+              -97.564176139,
+              30.190391117
+            ],
+            [
+              -97.563864202,
+              30.190395564
+            ],
+            [
+              -97.563869336,
+              30.190665752
+            ],
+            [
+              -97.564181273,
+              30.190661305
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P048",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5930275,
+        "lat": 30.1898408,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.66045,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.593186087,
+              30.189973663
+            ],
+            [
+              -97.593180857,
+              30.189703475
+            ],
+            [
+              -97.592868925,
+              30.189708004
+            ],
+            [
+              -97.592874153,
+              30.189978192
+            ],
+            [
+              -97.593186087,
+              30.189973663
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P049",
+        "flag": "REPEATED",
+        "pixels": 2,
+        "area_ha": 0.18,
+        "repeated_px": 2,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5914548,
+        "lat": 30.189188,
+        "transitions": "81>22>22 (1) | 81>23>23 (1)",
+        "edge": false,
+        "cnn_score": 0.83561,
+        "scored_px": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.59161597,
+              30.189455926
+            ],
+            [
+              -97.591605521,
+              30.188915549
+            ],
+            [
+              -97.591293591,
+              30.188920074
+            ],
+            [
+              -97.591304039,
+              30.189460451
+            ],
+            [
+              -97.59161597,
+              30.189455926
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P050",
+        "flag": "REPEATED",
+        "pixels": 3,
+        "area_ha": 0.27,
+        "repeated_px": 3,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5920708,
+        "lat": 30.1887737,
+        "transitions": "81>22>22 (2) | 81>23>23 (1)",
+        "edge": false,
+        "cnn_score": 0.87619,
+        "scored_px": 3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.592541309,
+              30.188901969
+            ],
+            [
+              -97.592536081,
+              30.18863178
+            ],
+            [
+              -97.591600296,
+              30.188645361
+            ],
+            [
+              -97.591605521,
+              30.188915549
+            ],
+            [
+              -97.592541309,
+              30.188901969
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P051",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5817564,
+        "lat": 30.1878418,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.20966,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.581914921,
+              30.187974657
+            ],
+            [
+              -97.581909728,
+              30.187704468
+            ],
+            [
+              -97.581597803,
+              30.187708965
+            ],
+            [
+              -97.581602995,
+              30.187979155
+            ],
+            [
+              -97.581914921,
+              30.187974657
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P052",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5964011,
+        "lat": 30.1868189,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.96565,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.596559701,
+              30.186951706
+            ],
+            [
+              -97.59655446,
+              30.186681516
+            ],
+            [
+              -97.596242539,
+              30.186686056
+            ],
+            [
+              -97.596247779,
+              30.186956245
+            ],
+            [
+              -97.596559701,
+              30.186951706
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P053",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6113469,
+        "lat": 30.185249,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.94572,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.611505454,
+              30.185381837
+            ],
+            [
+              -97.611500164,
+              30.185111647
+            ],
+            [
+              -97.61118825,
+              30.185116229
+            ],
+            [
+              -97.611193539,
+              30.185386418
+            ],
+            [
+              -97.611505454,
+              30.185381837
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P054",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.610723,
+        "lat": 30.1852582,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.96548,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.610881624,
+              30.185390999
+            ],
+            [
+              -97.610876336,
+              30.18512081
+            ],
+            [
+              -97.610564422,
+              30.185125389
+            ],
+            [
+              -97.610569709,
+              30.185395579
+            ],
+            [
+              -97.610881624,
+              30.185390999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P055",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6104058,
+        "lat": 30.1849926,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.95155,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.610564422,
+              30.185125389
+            ],
+            [
+              -97.610559135,
+              30.1848552
+            ],
+            [
+              -97.610247222,
+              30.184859779
+            ],
+            [
+              -97.610252508,
+              30.185129968
+            ],
+            [
+              -97.610564422,
+              30.185125389
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P056",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6094542,
+        "lat": 30.1841957,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.6063,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.609612829,
+              30.184328554
+            ],
+            [
+              -97.609607546,
+              30.184058363
+            ],
+            [
+              -97.609295636,
+              30.18406294
+            ],
+            [
+              -97.609300918,
+              30.18433313
+            ],
+            [
+              -97.609612829,
+              30.184328554
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P057",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6103582,
+        "lat": 30.1825609,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.99837,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.610516844,
+              30.182693675
+            ],
+            [
+              -97.610511557,
+              30.182423484
+            ],
+            [
+              -97.610199654,
+              30.182428063
+            ],
+            [
+              -97.610204939,
+              30.182698254
+            ],
+            [
+              -97.610516844,
+              30.182693675
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P058",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5355002,
+        "lat": 30.1836343,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.94205,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.535658709,
+              30.183767175
+            ],
+            [
+              -97.535653668,
+              30.183496981
+            ],
+            [
+              -97.535341756,
+              30.183501347
+            ],
+            [
+              -97.535346796,
+              30.183771541
+            ],
+            [
+              -97.535658709,
+              30.183767175
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P059",
+        "flag": "REPEATED",
+        "pixels": 2,
+        "area_ha": 0.18,
+        "repeated_px": 2,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6092613,
+        "lat": 30.1823067,
+        "transitions": "81>22>22 (2)",
+        "edge": false,
+        "cnn_score": 0.99603,
+        "scored_px": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.609575846,
+              30.182437218
+            ],
+            [
+              -97.609570563,
+              30.182167026
+            ],
+            [
+              -97.608946757,
+              30.182176178
+            ],
+            [
+              -97.608952038,
+              30.182446369
+            ],
+            [
+              -97.609575846,
+              30.182437218
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P060",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5482835,
+        "lat": 30.1831843,
+        "transitions": "81>23>23 (1)",
+        "edge": false,
+        "cnn_score": 0.86799,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.548442029,
+              30.18331721
+            ],
+            [
+              -97.548436946,
+              30.183047016
+            ],
+            [
+              -97.548125036,
+              30.183051418
+            ],
+            [
+              -97.548130118,
+              30.183321612
+            ],
+            [
+              -97.548442029,
+              30.18331721
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P061",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6094014,
+        "lat": 30.1814938,
+        "transitions": "81>22>24 (1)",
+        "edge": false,
+        "cnn_score": 0.99997,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.609559996,
+              30.181626643
+            ],
+            [
+              -97.609554713,
+              30.181356451
+            ],
+            [
+              -97.609242813,
+              30.181361027
+            ],
+            [
+              -97.609248096,
+              30.181631219
+            ],
+            [
+              -97.609559996,
+              30.181626643
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P062",
+        "flag": "REPEATED",
+        "pixels": 2,
+        "area_ha": 0.18,
+        "repeated_px": 2,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5353191,
+        "lat": 30.1822855,
+        "transitions": "31>23>23 (1) | 81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.99438,
+        "scored_px": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.535633506,
+              30.182416203
+            ],
+            [
+              -97.535628465,
+              30.182146008
+            ],
+            [
+              -97.535004652,
+              30.182154739
+            ],
+            [
+              -97.53500969,
+              30.182424934
+            ],
+            [
+              -97.535633506,
+              30.182416203
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P063",
+        "flag": "REPEATED",
+        "pixels": 2,
+        "area_ha": 0.18,
+        "repeated_px": 2,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5357794,
+        "lat": 30.1818736,
+        "transitions": "81>22>22 (2)",
+        "edge": false,
+        "cnn_score": 0.99435,
+        "scored_px": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.535940372,
+              30.182141641
+            ],
+            [
+              -97.535930289,
+              30.18160125
+            ],
+            [
+              -97.535618384,
+              30.181605617
+            ],
+            [
+              -97.535628465,
+              30.182146008
+            ],
+            [
+              -97.535940372,
+              30.182141641
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P064",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5479411,
+        "lat": 30.1815675,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.87825,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.548099629,
+              30.181700446
+            ],
+            [
+              -97.548094548,
+              30.181430252
+            ],
+            [
+              -97.547782644,
+              30.181434653
+            ],
+            [
+              -97.547787725,
+              30.181704848
+            ],
+            [
+              -97.548099629,
+              30.181700446
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P065",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6084393,
+        "lat": 30.1801566,
+        "transitions": "81>22>23 (1)",
+        "edge": false,
+        "cnn_score": 0.95839,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.608597894,
+              30.180289407
+            ],
+            [
+              -97.608592614,
+              30.180019214
+            ],
+            [
+              -97.608280719,
+              30.180023787
+            ],
+            [
+              -97.608285998,
+              30.18029398
+            ],
+            [
+              -97.608597894,
+              30.180289407
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P066",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6059231,
+        "lat": 30.1791124,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.98192,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.60608164,
+              30.179245197
+            ],
+            [
+              -97.606076369,
+              30.178975003
+            ],
+            [
+              -97.605764478,
+              30.17897957
+            ],
+            [
+              -97.605769748,
+              30.179249763
+            ],
+            [
+              -97.60608164,
+              30.179245197
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P067",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6077891,
+        "lat": 30.1788148,
+        "transitions": "81>22>23 (1)",
+        "edge": false,
+        "cnn_score": 0.98614,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.607947714,
+              30.178947587
+            ],
+            [
+              -97.607942436,
+              30.178677393
+            ],
+            [
+              -97.607630546,
+              30.178681965
+            ],
+            [
+              -97.607635823,
+              30.178952159
+            ],
+            [
+              -97.607947714,
+              30.178947587
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P068",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6062297,
+        "lat": 30.1788376,
+        "transitions": "81>22>23 (1)",
+        "edge": false,
+        "cnn_score": 0.99571,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.60638826,
+              30.178970436
+            ],
+            [
+              -97.606382987,
+              30.178700243
+            ],
+            [
+              -97.606071097,
+              30.17870481
+            ],
+            [
+              -97.606076369,
+              30.178975003
+            ],
+            [
+              -97.60638826,
+              30.178970436
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P069",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6062191,
+        "lat": 30.1782972,
+        "transitions": "82>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.99297,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.606377715,
+              30.178430049
+            ],
+            [
+              -97.606372442,
+              30.178159855
+            ],
+            [
+              -97.606060554,
+              30.178164422
+            ],
+            [
+              -97.606065826,
+              30.178434616
+            ],
+            [
+              -97.606377715,
+              30.178430049
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P070",
+        "flag": "MIXED",
+        "pixels": 2,
+        "area_ha": 0.18,
+        "repeated_px": 1,
+        "reversed_px": 1,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6077654,
+        "lat": 30.1775989,
+        "transitions": "81>22>22 (1) | 81>22>81 (1)",
+        "edge": false,
+        "cnn_score": 0.72396,
+        "scored_px": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.607926603,
+              30.177866811
+            ],
+            [
+              -97.607916048,
+              30.177326423
+            ],
+            [
+              -97.607604164,
+              30.177330994
+            ],
+            [
+              -97.607614717,
+              30.177871383
+            ],
+            [
+              -97.607926603,
+              30.177866811
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P071",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5400778,
+        "lat": 30.1781648,
+        "transitions": "95>23>23 (1)",
+        "edge": false,
+        "cnn_score": 0.06508,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.540236285,
+              30.178297667
+            ],
+            [
+              -97.540231229,
+              30.17802747
+            ],
+            [
+              -97.539919339,
+              30.178031849
+            ],
+            [
+              -97.539924393,
+              30.178302046
+            ],
+            [
+              -97.540236285,
+              30.178297667
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P072",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5285177,
+        "lat": 30.1772454,
+        "transitions": "82>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.93561,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.52867619,
+              30.177378312
+            ],
+            [
+              -97.528671172,
+              30.177108114
+            ],
+            [
+              -97.528359284,
+              30.17711246
+            ],
+            [
+              -97.528364301,
+              30.177382659
+            ],
+            [
+              -97.52867619,
+              30.177378312
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P073",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5244532,
+        "lat": 30.1767614,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.89434,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.524611621,
+              30.176894347
+            ],
+            [
+              -97.524606617,
+              30.176624149
+            ],
+            [
+              -97.52429473,
+              30.176628483
+            ],
+            [
+              -97.524299733,
+              30.176898682
+            ],
+            [
+              -97.524611621,
+              30.176894347
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P074",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5440969,
+        "lat": 30.1762164,
+        "transitions": "82>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.90366,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.544255398,
+              30.176349275
+            ],
+            [
+              -97.544250329,
+              30.176079077
+            ],
+            [
+              -97.543938446,
+              30.176083467
+            ],
+            [
+              -97.543943513,
+              30.176353666
+            ],
+            [
+              -97.544255398,
+              30.176349275
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P075",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.603349,
+        "lat": 30.175096,
+        "transitions": "82>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.78473,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.603507557,
+              30.175228781
+            ],
+            [
+              -97.603502294,
+              30.174958585
+            ],
+            [
+              -97.603190418,
+              30.174963144
+            ],
+            [
+              -97.60319568,
+              30.17523334
+            ],
+            [
+              -97.603507557,
+              30.175228781
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P076",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5419036,
+        "lat": 30.1757067,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.96032,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.542062084,
+              30.175839594
+            ],
+            [
+              -97.542057022,
+              30.175569395
+            ],
+            [
+              -97.541745141,
+              30.175573779
+            ],
+            [
+              -97.541750201,
+              30.175843978
+            ],
+            [
+              -97.542062084,
+              30.175839594
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P077",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5409427,
+        "lat": 30.1743688,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.93219,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.541101145,
+              30.174501749
+            ],
+            [
+              -97.541096088,
+              30.17423155
+            ],
+            [
+              -97.540784211,
+              30.174235931
+            ],
+            [
+              -97.540789268,
+              30.174506131
+            ],
+            [
+              -97.541101145,
+              30.174501749
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P078",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6079902,
+        "lat": 30.1731361,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.0024,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.60814876,
+              30.173268914
+            ],
+            [
+              -97.608143482,
+              30.172998717
+            ],
+            [
+              -97.607831614,
+              30.173003289
+            ],
+            [
+              -97.607836891,
+              30.173273486
+            ],
+            [
+              -97.60814876,
+              30.173268914
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P079",
+        "flag": "REPEATED",
+        "pixels": 2,
+        "area_ha": 0.18,
+        "repeated_px": 2,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5404698,
+        "lat": 30.1741052,
+        "transitions": "81>22>23 (2)",
+        "edge": false,
+        "cnn_score": 0.97067,
+        "scored_px": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.540784211,
+              30.174235931
+            ],
+            [
+              -97.540779154,
+              30.173965732
+            ],
+            [
+              -97.540155403,
+              30.173974492
+            ],
+            [
+              -97.540160458,
+              30.174244692
+            ],
+            [
+              -97.540784211,
+              30.174235931
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P080",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5318932,
+        "lat": 30.1742253,
+        "transitions": "81>23>23 (1)",
+        "edge": false,
+        "cnn_score": 0.99293,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.532051655,
+              30.174358256
+            ],
+            [
+              -97.532046626,
+              30.174088056
+            ],
+            [
+              -97.53173475,
+              30.174092412
+            ],
+            [
+              -97.531739777,
+              30.174362612
+            ],
+            [
+              -97.532051655,
+              30.174358256
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P081",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6039148,
+        "lat": 30.1721147,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.70119,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.604073399,
+              30.172247495
+            ],
+            [
+              -97.604068134,
+              30.171977297
+            ],
+            [
+              -97.60375627,
+              30.171981857
+            ],
+            [
+              -97.603761533,
+              30.172252055
+            ],
+            [
+              -97.604073399,
+              30.172247495
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P082",
+        "flag": "REPEATED",
+        "pixels": 2,
+        "area_ha": 0.18,
+        "repeated_px": 2,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6034207,
+        "lat": 30.1707705,
+        "transitions": "82>22>22 (1) | 82>23>23 (1)",
+        "edge": false,
+        "cnn_score": 0.88817,
+        "scored_px": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.603735216,
+              30.170901065
+            ],
+            [
+              -97.603729953,
+              30.170630866
+            ],
+            [
+              -97.603106234,
+              30.170639984
+            ],
+            [
+              -97.603111495,
+              30.170910183
+            ],
+            [
+              -97.603735216,
+              30.170901065
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P083",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6038833,
+        "lat": 30.1704935,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.88823,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.604041812,
+              30.170626305
+            ],
+            [
+              -97.604036548,
+              30.170356106
+            ],
+            [
+              -97.60372469,
+              30.170360667
+            ],
+            [
+              -97.603729953,
+              30.170630866
+            ],
+            [
+              -97.604041812,
+              30.170626305
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P084",
+        "flag": "REPEATED",
+        "pixels": 8,
+        "area_ha": 0.72,
+        "repeated_px": 8,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6041819,
+        "lat": 30.1698134,
+        "transitions": "82>22>22 (8)",
+        "edge": false,
+        "cnn_score": 0.83831,
+        "scored_px": 8
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.604660265,
+              30.170346983
+            ],
+            [
+              -97.604644466,
+              30.169536385
+            ],
+            [
+              -97.6037089,
+              30.16955007
+            ],
+            [
+              -97.603719426,
+              30.170090468
+            ],
+            [
+              -97.604031284,
+              30.170085908
+            ],
+            [
+              -97.604036548,
+              30.170356106
+            ],
+            [
+              -97.604660265,
+              30.170346983
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P085",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6029319,
+        "lat": 30.1696966,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.86266,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.60309045,
+              30.169829387
+            ],
+            [
+              -97.603085189,
+              30.169559188
+            ],
+            [
+              -97.602773334,
+              30.169563746
+            ],
+            [
+              -97.602778594,
+              30.169833945
+            ],
+            [
+              -97.60309045,
+              30.169829387
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P086",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6057333,
+        "lat": 30.1693853,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.71837,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.605891887,
+              30.169518127
+            ],
+            [
+              -97.605886617,
+              30.169247928
+            ],
+            [
+              -97.605574763,
+              30.169252494
+            ],
+            [
+              -97.605580032,
+              30.169522693
+            ],
+            [
+              -97.605891887,
+              30.169518127
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P087",
+        "flag": "REPEATED",
+        "pixels": 2,
+        "area_ha": 0.18,
+        "repeated_px": 2,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6049537,
+        "lat": 30.1693967,
+        "transitions": "82>22>22 (2)",
+        "edge": false,
+        "cnn_score": 0.6681,
+        "scored_px": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.605268177,
+              30.169527258
+            ],
+            [
+              -97.605262908,
+              30.169257059
+            ],
+            [
+              -97.6046392,
+              30.169266186
+            ],
+            [
+              -97.604644466,
+              30.169536385
+            ],
+            [
+              -97.605268177,
+              30.169527258
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P088",
+        "flag": "REPEATED",
+        "pixels": 2,
+        "area_ha": 0.18,
+        "repeated_px": 2,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6035477,
+        "lat": 30.1692822,
+        "transitions": "82>22>22 (2)",
+        "edge": false,
+        "cnn_score": 0.84067,
+        "scored_px": 2
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.6037089,
+              30.16955007
+            ],
+            [
+              -97.603698374,
+              30.169009671
+            ],
+            [
+              -97.603386521,
+              30.16901423
+            ],
+            [
+              -97.603397045,
+              30.169554629
+            ],
+            [
+              -97.6037089,
+              30.16955007
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P089",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6060399,
+        "lat": 30.1691105,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.7409,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.606198471,
+              30.169243361
+            ],
+            [
+              -97.6061932,
+              30.168973162
+            ],
+            [
+              -97.605881346,
+              30.168977728
+            ],
+            [
+              -97.605886617,
+              30.169247928
+            ],
+            [
+              -97.606198471,
+              30.169243361
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P090",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6054162,
+        "lat": 30.1691197,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.69072,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.605574763,
+              30.169252494
+            ],
+            [
+              -97.605569493,
+              30.168982294
+            ],
+            [
+              -97.60525764,
+              30.168986859
+            ],
+            [
+              -97.605262908,
+              30.169257059
+            ],
+            [
+              -97.605574763,
+              30.169252494
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P091",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6057228,
+        "lat": 30.1688449,
+        "transitions": "82>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.80839,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.605881346,
+              30.168977728
+            ],
+            [
+              -97.605876076,
+              30.168707529
+            ],
+            [
+              -97.605564224,
+              30.168712094
+            ],
+            [
+              -97.605569493,
+              30.168982294
+            ],
+            [
+              -97.605881346,
+              30.168977728
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P092",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6047872,
+        "lat": 30.1688586,
+        "transitions": "82>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.59606,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.604945787,
+              30.168991423
+            ],
+            [
+              -97.60494052,
+              30.168721223
+            ],
+            [
+              -97.604628668,
+              30.168725787
+            ],
+            [
+              -97.604633934,
+              30.168995986
+            ],
+            [
+              -97.604945787,
+              30.168991423
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P093",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6041583,
+        "lat": 30.1685975,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.69667,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.604316815,
+              30.168730349
+            ],
+            [
+              -97.60431155,
+              30.168460149
+            ],
+            [
+              -97.603999699,
+              30.16846471
+            ],
+            [
+              -97.604004963,
+              30.16873491
+            ],
+            [
+              -97.604316815,
+              30.168730349
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P094",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5901249,
+        "lat": 30.1688019,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.94295,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.59028343,
+              30.168934734
+            ],
+            [
+              -97.590278211,
+              30.168664534
+            ],
+            [
+              -97.589966358,
+              30.168669055
+            ],
+            [
+              -97.589971576,
+              30.168939256
+            ],
+            [
+              -97.59028343,
+              30.168934734
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P095",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6050885,
+        "lat": 30.1683136,
+        "transitions": "82>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.96325,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.605247104,
+              30.16844646
+            ],
+            [
+              -97.605241836,
+              30.168176259
+            ],
+            [
+              -97.604929986,
+              30.168180824
+            ],
+            [
+              -97.604935253,
+              30.168451024
+            ],
+            [
+              -97.605247104,
+              30.16844646
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P096",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.6044648,
+        "lat": 30.1683228,
+        "transitions": "81>22>22 (1)",
+        "edge": false,
+        "cnn_score": 0.79971,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.604623402,
+              30.168455587
+            ],
+            [
+              -97.604618136,
+              30.168185387
+            ],
+            [
+              -97.604306285,
+              30.168189949
+            ],
+            [
+              -97.60431155,
+              30.168460149
+            ],
+            [
+              -97.604623402,
+              30.168455587
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P097",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5629525,
+        "lat": 30.1670303,
+        "transitions": "71>22>23 (1)",
+        "edge": false,
+        "cnn_score": 0.98732,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.563110981,
+              30.167163172
+            ],
+            [
+              -97.563105852,
+              30.166892969
+            ],
+            [
+              -97.562794004,
+              30.166897413
+            ],
+            [
+              -97.562799133,
+              30.167167616
+            ],
+            [
+              -97.563110981,
+              30.167163172
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "patch_id": "P098",
+        "flag": "REPEATED",
+        "pixels": 1,
+        "area_ha": 0.09,
+        "repeated_px": 1,
+        "reversed_px": 0,
+        "unknown_px": 0,
+        "t2_valid_pct": 100.0,
+        "run_id": "bcr-857e4a3dfca38a23",
+        "lon": -97.5641794,
+        "lat": 30.1659317,
+        "transitions": "71>23>23 (1)",
+        "edge": true,
+        "cnn_score": 0.94718,
+        "scored_px": 1
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -97.56433784,
+              30.166064574
+            ],
+            [
+              -97.564332707,
+              30.16579437
+            ],
+            [
+              -97.564020863,
+              30.165798818
+            ],
+            [
+              -97.564025996,
+              30.166069022
+            ],
+            [
+              -97.56433784,
+              30.166064574
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

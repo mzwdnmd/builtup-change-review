@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "acquired": "2026-12-18",
+  "citation": "U.S. Geological Survey, 2024, Annual NLCD Collection 1 Science Products, U.S. Geological Survey data release, https://doi.org/10.5066/P94UXNTS",
+  "sentinel": "Contains modified Copernicus Sentinel data (2021, 2022, 2023, 2024).",
+  "nlcd": [
+    {
+      "year": 2021,
+      "name": "Annual_NLCD_LndCov_2021_CU_C1V0",
+      "version": "Annual NLCD Collection 1.0: 1985 - 2023",
+      "object_id": 37,
+      "url": "https://di-nlcd.img.arcgis.com/arcgis/rest/services/USA_NLCD_Annual_LandCover/ImageServer/exportImage?bbox=-154995%2C789015%2C-142995%2C801015&size=400%2C400&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B37%5D%7D&renderingRule=%7B%22rasterFunction%22%3A%22None%22%7D&f=image",
+      "file": "2021.tif"
+    },
+    {
+      "year": 2022,
+      "name": "Annual_NLCD_LndCov_2022_CU_C1V0",
+      "version": "Annual NLCD Collection 1.0: 1985 - 2023",
+      "object_id": 38,
+      "url": "https://di-nlcd.img.arcgis.com/arcgis/rest/services/USA_NLCD_Annual_LandCover/ImageServer/exportImage?bbox=-154995%2C789015%2C-142995%2C801015&size=400%2C400&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B38%5D%7D&renderingRule=%7B%22rasterFunction%22%3A%22None%22%7D&f=image",
+      "file": "2022.tif"
+    },
+    {
+      "year": 2023,
+      "name": "Annual_NLCD_LndCov_2023_CU_C1V0",
+      "version": "Annual NLCD Collection 1.0: 1985 - 2023",
+      "object_id": 39,
+      "url": "https://di-nlcd.img.arcgis.com/arcgis/rest/services/USA_NLCD_Annual_LandCover/ImageServer/exportImage?bbox=-154995%2C789015%2C-142995%2C801015&size=400%2C400&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B39%5D%7D&renderingRule=%7B%22rasterFunction%22%3A%22None%22%7D&f=image",
+      "file": "2023.tif"
+    },
+    {
+      "year": 2024,
+      "name": "Annual_NLCD_LndCov_2024_CU_C1V1",
+      "version": "Annual NLCD Collection 1.1: 2024",
+      "object_id": 40,
+      "url": "https://di-nlcd.img.arcgis.com/arcgis/rest/services/USA_NLCD_Annual_LandCover/ImageServer/exportImage?bbox=-154995%2C789015%2C-142995%2C801015&size=400%2C400&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B40%5D%7D&renderingRule=%7B%22rasterFunction%22%3A%22None%22%7D&f=image",
+      "file": "2024.tif"
+    }
+  ],
+  "imagery": [
+    {
+      "item": "S2B_14RPU_20211031_1_L2A",
+      "scene": "S2B_MSIL2A_20211031T171449_N0500_R112_T14RPU_20230106T215532.SAFE",
+      "date": "2021-10-31T17:25:24.945000Z",
+      "stac": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_14RPU_20211031_1_L2A",
+      "tci": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/14/R/PU/2021/10/S2B_14RPU_20211031_1_L2A/TCI.tif",
+      "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/14/R/PU/2021/10/S2B_14RPU_20211031_1_L2A/SCL.tif",
+      "file": "2021.jpg",
+      "mask": "2021_scl.png"
+    },
+    {
+      "item": "S2A_14RPU_20221001_0_L2A",
+      "scene": "S2A_MSIL2A_20221001T171131_N0400_R112_T14RPU_20221001T231957.SAFE",
+      "date": "2022-10-01T17:25:30.960000Z",
+      "stac": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_14RPU_20221001_0_L2A",
+      "tci": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/14/R/PU/2022/10/S2A_14RPU_20221001_0_L2A/TCI.tif",
+      "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/14/R/PU/2022/10/S2A_14RPU_20221001_0_L2A/SCL.tif",
+      "file": "2022.jpg",
+      "mask": "2022_scl.png"
+    },
+    {
+      "item": "S2A_14RPU_20231016_1_L2A",
+      "scene": "S2A_MSIL2A_20231016T171311_N0509_R112_T14RPU_20231016T232259.SAFE",
+      "date": "2023-10-16T17:25:22.689000Z",
+      "stac": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_14RPU_20231016_1_L2A",
+      "tci": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/14/R/PU/2023/10/S2A_14RPU_20231016_1_L2A/TCI.tif",
+      "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/14/R/PU/2023/10/S2A_14RPU_20231016_1_L2A/SCL.tif",
+      "file": "2023.jpg",
+      "mask": "2023_scl.png"
+    },
+    {
+      "item": "S2A_14RPU_20241010_0_L2A",
+      "scene": "S2A_MSIL2A_20241010T171231_N0511_R112_T14RPU_20241010T222145.SAFE",
+      "date": "2024-10-10T17:25:21.141000Z",
+      "stac": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_14RPU_20241010_0_L2A",
+      "tci": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/14/R/PU/2024/10/S2A_14RPU_20241010_0_L2A/TCI.tif",
+      "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/14/R/PU/2024/10/S2A_14RPU_20241010_0_L2A/SCL.tif",
+      "file": "2024.jpg",
+      "mask": "2024_scl.png"
+    }
+  ],
+  "checksums": {
+    "2021.jpg": "438e3aa85e351eb7f859cf2fc7efabe58735338dfc6bf4b85e795a94a51f8aa5",
+    "2021.tif": "215fa8d297466613ac0f175456d24992936b1ee51298a603dbf31fc31bab25a8",
+    "2021_scl.png": "e7dd388cfd373678e1454abac0b5451c160e627639d834ca9c875f87261a95f2",
+    "2022.jpg": "3a1c332c75ff4aa570285e00a73c3190a3ed68f987c124a90d2686e6d88af124",
+    "2022.tif": "65e8ea6563e6bb794f7c40ecaffe6b46b6c582b29e3b1abaf2178355c270012d",
+    "2022_scl.png": "764c802f44fb056b312e788ab2985f2201d471a599cd699f32b7c11d9ed4960c",
+    "2023.jpg": "bd3db66cfa9b9eebf7e4d8fe3ce76a370204c8146356ac38d9489f8ac413092b",
+    "2023.tif": "6f2d3ed40c2df4d7f135bb3b49914bbdbc126b1b2cfacf1a7a665218e516ea39",
+    "2023_scl.png": "a6e81b9442731523abcf4103db55907c6a33f157efacf70d500a0efbcffd1758",
+    "2024.jpg": "37bad991cefabbac344ae2e7663b86bd8d6a20321c3c28e26dd34d39ddaff2d7",
+    "2024.tif": "f71182f56db32470959359c8139eccba518c94d48f1b63378fb008fca9f28a7e",
+    "2024_scl.png": "3b2764285b11068a7b5bd01022da34c6b91214ce8907c711f0fe993fff6c1dc7"
+  },
+  "place": "Austin"
+}

@@ -1,0 +1,39 @@
+{
+  "train": "Austin 2021-2022",
+  "seed": 17,
+  "epochs": 15,
+  "device": "cpu",
+  "torch": "2.16.0+cpu",
+  "positive": 731,
+  "negative": 5848,
+  "max_export_difference": 3.2782554626464844e-07,
+  "test": "2022-2023",
+  "evaluation": {
+    "austin": {
+      "eligible": 140506,
+      "entries": 141,
+      "top_k": 1406,
+      "cnn": {
+        "average_precision": 0.031961,
+        "entry_cells_in_top_1pct": 51
+      },
+      "rgb_difference": {
+        "average_precision": 0.006865,
+        "entry_cells_in_top_1pct": 17
+      }
+    },
+    "aurora": {
+      "eligible": 30337,
+      "entries": 864,
+      "top_k": 304,
+      "cnn": {
+        "average_precision": 0.185754,
+        "entry_cells_in_top_1pct": 104
+      },
+      "rgb_difference": {
+        "average_precision": 0.02873,
+        "entry_cells_in_top_1pct": 13
+      }
+    }
+  }
+}

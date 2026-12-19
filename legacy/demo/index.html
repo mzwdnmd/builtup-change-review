@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Built-up change review • Classification evidence</title>
+<style>
+*{box-sizing:border-box}body{background:#f3f6f5;color:#142f38;font:15px/1.55 system-ui,"Microsoft YaHei",sans-serif;margin:0}main{margin:auto;max-width:1180px;padding:24px 3% 22px}header,.line,.title,.controls,.legend{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}h1,h2,p,figure{margin:0}h1{font-size:clamp(21px,3vw,32px);letter-spacing:-.6px}header{align-items:flex-start;margin:0 0 14px}h2{font-size:19px}small,.tag,code{font:600 12px/1.5 ui-monospace,Consolas,monospace;letter-spacing:.4px}.tag{background:#ffe7b1;color:#764416;padding:4px 8px;border-radius:5px;display:inline-block}button,select{border:1px solid #becbc9;background:white;border-radius:6px;padding:8px 12px;color:#163b43;font:inherit;font-size:14px;cursor:pointer}button:hover,select:hover{border-color:#0d7b75}button:focus-visible,select:focus-visible{outline:3px solid #f2ae38}button:disabled{opacity:.5;cursor:default}.cta{background:#0d625b;color:white;border:1px solid transparent}.hint,footer{font-size:13px;color:#52686d;margin-top:5px}.work{display:grid;grid-template-columns:220px 1fr;gap:14px}.panel,nav{background:white;border:1px solid #d5dfdf;border-radius:12px;min-width:0}nav{padding:12px}#queue{max-height:420px;overflow:auto}nav button{display:block;text-align:left;width:100%;margin:6px 0;padding:10px;border:1px solid transparent;background:#f4f7f7}nav button[aria-pressed=true]{background:#def2eb;border-color:#2a8372;color:#105750}nav button strong{display:block;font-size:13px;margin:4px 0}.panel{padding:17px}.maps{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:14px 0 8px}svg{width:100%;display:block;border-radius:5px}figcaption{font-weight:600;font-size:13px;margin-bottom:6px}.legend{justify-content:flex-start;gap:8px 18px;font-size:12px;color:#456060}.legend b{display:inline-block;height:12px;width:12px;vertical-align:-2px;border-radius:2px;margin-right:5px}.measure{margin:14px 0 10px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;border-top:1px solid #e5ecea;padding-top:11px}.measure div{color:#52686d;font-size:12px}.measure strong{font-size:19px;display:block;color:#143648}.advice{border-left:3px solid #eb9a34;padding:9px 12px;background:#fffaed;font-size:14px}.controls{margin-top:14px;justify-content:flex-start}footer{margin:13px 0}select{max-width:100%}#tag{font-size:12px}#qhead{margin:0 0 5px;font-weight:650;font-size:14px}#mark{font-size:13px;color:#106558}
+@media(max-width:800px){.work{grid-template-columns:1fr}#queue{display:flex;gap:7px;overflow-x:auto}nav button{width:auto;flex:0 0 auto;padding:5px 9px;margin:0}nav button strong{margin:1px 0}#qhead{font-size:13px}.panel{padding:12px}.maps{gap:5px}figcaption{font-size:12px}.measure{grid-template-columns:repeat(2,1fr)}.legend{gap:5px 12px}main{padding:12px}.title{gap:5px}.title small{font-size:11px}.hint{font-size:12px}}
+</style></head>
+<body><main><header><div><span class="tag" id="tag"></span><h1 id="heading"></h1><p id="lead" class="hint"></p></div>
+<div class="line"><button id="lang">中文</button><button id="download" class="cta"></button></div></header>
+<div class="work"><nav><div id="qhead"></div><div id="queue"></div></nav>
+<section class="panel" id="panel" aria-live="polite"><div class="title"><h2 id="title"></h2><small id="area"></small></div>
+<div class="maps" id="maps"></div><div id="legend" class="legend"></div><div class="measure" id="measure"></div><p class="advice" id="advice"></p><div class="controls"><label id="sl" for="action"></label><select id="action"></select><button id="next"></button><span id="mark"></span></div></section></div>
+<footer id="notes"></footer></main>
+<script>
+const data={"meta": {"synthetic": true, "input_sha256": ["e4bec19c6f23ee169d98424527ebf54d8cb3d6fc3db291544e0e6882017220b2", "809945fbfd2359d4b1acecbd32066db380a3317ee242e70aca80e12af60af13f", "309278ff42b9307aa876889c728fc30f374726e3438ad4d8cac86333841df4ea"], "band_values": {"other": 0, "target": 1, "unknown": 255}, "crs": "EPSG:5070", "grid": [0.0, 30.0, 0.0, 1500000.0, 0.0, -30.0], "shape": [29, 72], "connectivity": 4, "valid_pair_px": 2088, "excluded_pair_px": 0, "candidates": 3, "scope": "T0=0 and T1=1. T2 is follow-up evidence only.", "gdal": "3.10.3"}, "rows": [{"patch_id": "P001", "flag": "REPEATED", "pixels": 12, "area_ha": 1.08, "repeated_px": 12, "reversed_px": 0, "unknown_px": 0, "t2_valid_pct": 100.0}, {"patch_id": "P002", "flag": "REVERSED", "pixels": 12, "area_ha": 1.08, "repeated_px": 0, "reversed_px": 12, "unknown_px": 0, "t2_valid_pct": 100.0}, {"patch_id": "P003", "flag": "NO_FOLLOWUP", "pixels": 12, "area_ha": 1.08, "repeated_px": 0, "reversed_px": 0, "unknown_px": 12, "t2_valid_pct": 0.0}], "chips": [{"grid": [["00010000000000000000", "10010000111101111011", "00010000111100000011", "00010000000000000011", "00010000000000000000", "11010000000000000000", "00010000000000000000", "00010000000000000000", "00010000000000000000", "10011100000000100000", "10011100000000000000", "00011110000000000000", "00010000000000000000", "00011100000001111011", "00010000000000000011"], ["00010000000000000000", "10010000111101111011", "00010000111100000011", "00010000000000000011", "00010000000000000000", "11010000000000000000", "00010000111100000000", "00010000111100000000", "00010000111100000000", "10011100000000100000", "10011100000000000000", "00011110000000000000", "00010000000000000000", "00011100000001111011", "00010000000000000011"], ["00010000000000000000", "10010000111101111011", "00010000111100000011", "00010000000000000011", "00010000000000000000", "11010000000000000000", "00010000111100000000", "00010000111100000000", "00010000111100000000", "10011100000000100000", "10011100000000000000", "00011110000000000000", "00010000000000000000", "00011100000001111011", "00010000000000000011"]], "mask": ["00000000000000000000", "00000000000000000000", "00000000000000000000", "00000000000000000000", "00000000000000000000", "00000000000000000000", "00000000111100000000", "00000000111100000000", "00000000111100000000", "00000000000000000000", "00000000000000000000", "00000000000000000000", "00000000000000000000", "00000000000000000000", "00000000000000000000"], "stride": 1}, {"grid": [["00010000000000000000", "00010000000000000001", "00010000000000000000", "00010000000000000000", "00010000000000000000", "10011100000000111101", "10010000000000111101", "10010000000000000000", "00010000000000000000", "00011100000000111001", "00011100000000111001", "00011110000000000000", "00010000000000000000", "11111111000000110001", "11111111000000110000"], ["00010000000000000000", "00010000000000000001", "00010000000000000000", "00010000000000000000", "00010000000000000000", "10011100000000111101", "10010000111100111101", "10010000111100000000", "00010000111100000000", "00011100000000111001", "00011100000000111001", "00011110000000000000", "00010000000000000000", "11111111000000110001", "11111111000000110000"], ["00010000000000000000", "00010000000000000001", "00010000000000000000", "00010000000000000000", "00010000000000000000", "10011100000000111101", "10010000000000111101", "10010000000000000000", "00010000000000000000", "00011100000000111001", "00011100000000111001", "00011110000000000000", "00010000000000000000", "11111111000000110001", "11111111000000110000"]], "mask": ["00000000000000000000", "00000000000000000000", "00000000000000000000", "00000000000000000000", "00000000000000000000", "00000000000000000000", "00000000111100000000", "00000000111100000000", "00000000111100000000", "00000000000000000000", "00000000000000000000", "00000000000000000000", "00000000000000000000", "00000000000000000000", "00000000000000000000"], "stride": 1}, {"grid": [["00010000000000000000", "11110000001110011100", "00010000001110000000", "00010000001110000000", "00010000000000000000", "00010000000000011000", "00010000000000000000", "00010000000000000000", "00010000000000000000", "00010000000000000000", "00010000000000000000", "00010000000000000000", "00010000000000000000", "11110111001110011000", "00010111001110000000"], ["00010000000000000000", "11110000001110011100", "00010000001110000000", "00010000001110000000", "00010000000000000000", "00010000000000011000", "00010000111100000000", "00010000111100000000", "00010000111100000000", "00010000000000000000", "00010000000000000000", "00010000000000000000", "00010000000000000000", "11110111001110011000", "00010111001110000000"], ["00010000000000000000", "11110000001110011100", "00010000001110000000", "00010000001110000000", "00010000000000000000", "00010000000000011000", "00010000????00000000", "00010000????00000000", "00010000????00000000", "00010000000000000000", "00010000000000000000", "00010000000000000000", "00010000000000000000", "11110111001110011000", "00010111001110000000"]], "mask": ["00000000000000000000", "00000000000000000000", "00000000000000000000", "00000000000000000000", "00000000000000000000", "00000000000000000000", "00000000111100000000", "00000000111100000000", "00000000111100000000", "00000000000000000000", "00000000000000000000", "00000000000000000000", "00000000000000000000", "00000000000000000000", "00000000000000000000"], "stride": 1}]};
+const {rows,meta,chips}=data;
+let zh=location.hash==='#zh', current=0;
+const $=id=>document.getElementById(id), T=(en,cn)=>zh?cn:en;
+const actions=rows.map(()=>"pending");
+function key(k){return ({
+ REPEATED:T('Repeated class','后期仍为目标类'),REVERSED:T('Label reversal','后期类别反转'),NO_FOLLOWUP:T('Missing follow-up','缺少后期数据'),MIXED:T('Mixed evidence','多种状态并存')
+})[k]}
+function explain(k){return ({
+ REPEATED:T('The label persists at T2. Verify with independent imagery before reporting development.','T2 仍标为目标类。需要独立影像支持，才能进一步判断是否真的开发。'),
+ REVERSED:T('Inspect this patch first. Check for a temporary surface, class confusion or real removal.','优先回看此处的原始影像。临时地表、分类混淆或真实拆除都可能造成反转。'),
+ NO_FOLLOWUP:T('Find another observation. A missing value cannot establish a reversal.','先找可用的后续观测。缺测不能作为类别反转的依据。'),
+ MIXED:T('Inspect the within-patch counts and boundaries. Do not assign one conclusion to the entire patch.','查看斑块内三种状态的像元数量和边界，保留局部差异。')
+})[k]}
+function chip(grid,mask,i,idx){
+ const hh=grid.length, ww=grid[0].length, c={'0':'#dce8e0','1':'#194e61','?':'url(#h'+i+')'};
+ const label=[T('T0 · Baseline','T0 · 基期'),T('T1 · Detection','T1 · 变化期'),T('T2 · Follow-up','T2 · 后续期')][i];
+ let cells='', path='';
+ for(let y=0;y<hh;y++)for(let x=0;x<ww;x++){
+ cells+='<rect x="'+x+'" y="'+y+'" width="1" height="1" fill="'+c[grid[y][x]]+'" stroke="white" stroke-opacity=".32" stroke-width=".04"/>';
+ if(mask[y][x]==='1'){
+  if(mask[y-1]?.[x]!=='1')path+='M'+x+' '+y+'h1';
+  if(mask[y+1]?.[x]!=='1')path+='M'+x+' '+(y+1)+'h1';
+  if(mask[y][x-1]!=='1')path+='M'+x+' '+y+'v1';
+  if(mask[y][x+1]!=='1')path+='M'+(x+1)+' '+y+'v1';
+ }}
+ return '<figure><figcaption>'+label+'</figcaption><svg role="img" aria-label="'+rows[idx].patch_id+' '+label+'" viewBox="0 0 '+ww+' '+hh+'"><defs><pattern id="h'+i+'" width=".5" height=".5" patternUnits="userSpaceOnUse"><rect width=".5" height=".5" fill="#fff1d8"/><path d="M0 .5L.5 0" stroke="#866c53" stroke-width=".11"/></pattern></defs>'+cells+'<path d="'+path+'" fill="none" stroke="#fa7627" stroke-width=".22" stroke-linecap="square"/></svg></figure>'
+}
+function draw(){
+ document.documentElement.lang=zh?'zh-CN':'en';
+ $('lang').textContent=T('中文','English');
+ $('tag').textContent=meta.synthetic?T('SYNTHETIC DATA  /  DEMO','合成数据  /  演示'):T('USER INPUT  /  CHECK SOURCES','自备输入  /  请核对来源');
+ $('heading').textContent=T('Built-up change review','建成区变化复核');
+ $('lead').textContent=T('Select a patch to follow its classification across three maps.','点选斑块，对照三期分类结果。这里展示的是分类图，判断真实变化还需要原始影像。');
+ $('download').textContent=T('Export triage CSV','导出分流 CSV');
+ $('download').disabled=!rows.length;
+ $('qhead').textContent=T('Candidates','候选斑块')+'  ·  '+rows.length+'   /   '+rows.reduce((n,r)=>n+r.area_ha,0).toFixed(2)+' ha';
+ $('queue').innerHTML=rows.map((r,i)=>'<button aria-pressed="'+(current===i)+'" data-id="'+i+'"><code>'+r.patch_id+'</code> '+(actions[i]==='pending'?'':' ✓')+'<strong>'+key(r.flag)+'</strong>'+r.area_ha.toFixed(2)+' ha</button>').join('');
+ $('notes').textContent=T('Class maps only. A repeated label is not field verification. Actions are temporary. Export before reloading.','复核动作仅在本次打开期间保留，刷新前请导出。目标类持续出现也不能替代独立验证。')+'  ·  '+meta.excluded_pair_px+T(' pixels excluded at T0/T1.',' 个像元因前两期缺测未纳入比较。')+(meta.synthetic?T(' All coordinates are fictional.',' 示例坐标为虚构。'):'');
+ if(!rows.length){$('panel').textContent=T('No valid 0 → 1 transitions.','没有有效的 0 → 1 变化。');return}
+ const r=rows[current], b=chips[current];
+ $('title').textContent=r.patch_id+'   /   '+key(r.flag);
+ $('area').textContent=r.pixels+' px  ·  '+r.area_ha.toFixed(2)+' ha'+(b.stride>1?' · preview 1/'+b.stride:'');
+ $('maps').innerHTML=b.grid.map((g,i)=>chip(g,b.mask,i,current)).join('');
+ $('legend').innerHTML=['background:#194e61','background:#dce8e0','background:repeating-linear-gradient(135deg,#fff1d8 0 3px,#866c53 3px 4px)','border:2px solid #fa7627'].map((s,i)=>'<span><b style="'+s+'"></b>'+[T('Target','目标类'),T('Other','其他'),T('NoData','缺测'),T('T0 → T1 gain','前两期新增范围')][i]+'</span>').join('');
+ $('measure').innerHTML=[r.repeated_px,r.reversed_px,r.unknown_px,r.t2_valid_pct+'%'].map((v,i)=>'<div>'+[T('Repeated pixels','仍为目标类 / 像元'),T('Reversed pixels','反转 / 像元'),T('Unknown pixels','缺测 / 像元'),T('T2 coverage','后期有效覆盖')][i]+'<strong>'+v+'</strong></div>').join('');
+ $('advice').textContent=explain(r.flag);
+ $('sl').textContent=T('Next action','下一步');
+ $('action').innerHTML=['pending','inspect','get_data','routine'].map((v,i)=>'<option value="'+v+'">'+[T('Not assigned','未分配'),T('Check imagery first','优先核图'),T('Obtain more data','补充数据'),T('Routine review','常规复核')][i]+'</option>').join('');
+ $('action').value=actions[current];
+ $('next').textContent=T('Next patch →','下一块 →');$('next').disabled=rows.length<2;
+ $('mark').textContent=actions.filter(x=>x!=='pending').length+' / '+rows.length+T(' assigned',' 已分配')
+}
+$('lang').onclick=()=>{zh=!zh;draw()};
+$('queue').onclick=e=>{let b=e.target.closest('button');if(b){current=+b.dataset.id;draw()}};
+$('action').onchange=e=>{actions[current]=e.target.value;draw()};
+$('next').onclick=()=>{current=(current+1)%rows.length;draw();$('queue').querySelector('[aria-pressed=true]').scrollIntoView({block:'nearest',inline:'nearest'})};
+$('download').onclick=()=>{
+ const a=document.createElement('a'), cols=Object.keys(rows[0]);
+ const lines=[[...cols,'synthetic','action','t0_sha256','t1_sha256','t2_sha256'].join(','),...rows.map((r,i)=>[...cols.map(k=>r[k]),meta.synthetic,actions[i],...meta.input_sha256].join(','))];
+ const u=URL.createObjectURL(new Blob([lines.join('\r\n')+'\r\n'],{type:'text/csv;charset=utf-8'}));a.href=u;a.download=(meta.synthetic?'synthetic-':'')+'triage.csv';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1000)
+};draw();
+</script></body></html>

@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.tif binary
+*.jpg binary
+*.png binary
+*.mp4 binary
+*.csv -text
+*.csv whitespace=cr-at-eol
+*.npz binary
+*.pdf binary

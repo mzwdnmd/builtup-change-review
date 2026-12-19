@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Built-up Change Review · 1.0</title>
+<style>
+:root{--ink:#163732;--muted:#55716c;--line:#d6e1dc;--bg:#f4f7f4;--teal:#006d60;--lime:#d2f873;--cream:#fff4de;--orange:#9d4a0b}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:14px/1.52 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}h1,h2,h3,p,figure{margin:0}h1{font-size:clamp(22px,2.6vw,32px);letter-spacing:-.8px;line-height:1.2}h2{font-size:19px;letter-spacing:-.35px}h3{font-size:15px}button,select,input{font:inherit;color:inherit;border:1px solid #c9d8d3;border-radius:7px;background:white;padding:7px 11px;min-width:0}button,select{cursor:pointer}button:hover,select:hover{border-color:var(--teal);background:#eef7f3}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #46afae}button:disabled{opacity:.45;cursor:default}a{color:var(--teal)}.wrap{max-width:1280px;margin:auto;padding:0 26px}.bar,.row,.brand,.actions,.tags{display:flex;align-items:center;gap:10px}.bar,.row{justify-content:space-between}.row,.tags,.actions{flex-wrap:wrap}
+header{background:#0b332e;color:white}.bar{min-height:66px;padding-block:12px}.brand{font-size:17px;font-weight:660;letter-spacing:-.3px}.brand svg{color:var(--lime)}.bar button{font-size:13px;color:#fff;border-color:#49706b;background:#18463f}.bar button:hover{background:#286158}.bar #save{background:var(--lime);color:#193b25;border-color:var(--lime);font-weight:650}
+.intro{padding:25px 0 21px}.cap{font-size:11px;letter-spacing:1.5px;font-weight:720;color:var(--teal);text-transform:uppercase;margin-bottom:5px}.muted,small{color:var(--muted);font-size:13px}.metrics{display:flex;align-items:center;gap:20px}.metrics div{padding-left:20px;border-left:1px solid #c6d4ce}.metrics strong{font-size:23px;letter-spacing:-.3px;line-height:1.2;display:block;font-variant-numeric:tabular-nums}.metrics small{font-size:12px}
+.layout{display:grid;grid-template-columns:274px minmax(0,1fr);gap:17px;align-items:start}.panel{background:white;border:1px solid var(--line);border-radius:13px;overflow:hidden}.side{padding:14px}.side h3{margin:0 0 10px}.map{position:relative}.map canvas{width:100%;aspect-ratio:1;display:block;border-radius:7px;cursor:crosshair}.map span{position:absolute;bottom:8px;left:8px;color:white;background:#142523b3;font-size:11px;padding:2px 6px;border-radius:4px;pointer-events:none}.side .muted{margin:7px 0 13px;font-size:12px}.side select{font-size:13px;width:100%}.queue{max-height:278px;overflow-y:auto;margin:7px -5px -3px;scrollbar-width:thin}.queue button{display:grid;width:100%;text-align:left;grid-template-columns:1fr 1.2fr 1fr;align-items:center;padding:10px 7px;border:0;border-radius:5px;font-size:13px;gap:4px;font-variant-numeric:tabular-nums}.queue button[aria-current=true]{background:#e1f2ec;box-shadow:inset 3px 0 var(--teal)}.queue button span:last-child{text-align:right}.queue b{font-size:12px}.warn{color:var(--orange)}.main{min-width:0}.main>.panel{padding:19px}.flag{padding:3px 9px;border-radius:5px;font-size:12px;background:#e4f3ee;color:var(--teal);font-weight:650}.flag.warn{background:var(--cream);color:var(--orange)}.mono{font:600 14px/1.4 ui-monospace,monospace}#id{font-size:24px;letter-spacing:-.8px}#coords{font-size:12px}.nav button{font-size:17px;padding:3px 12px}.nav small{font-variant-numeric:tabular-nums}.callout{margin:14px 0;background:#eef6f2;padding:11px 14px;border-left:3px solid var(--teal);border-radius:3px 7px 7px 3px}.callout.mix{background:#fff5e7;border-color:#dc8727}.callout strong{font-weight:680}.tools{margin-bottom:10px;font-size:13px}.switch{display:inline-flex;background:#eff4f1;padding:3px;border-radius:7px}.switch button{border:0;background:transparent;color:var(--muted);font-size:13px;padding:6px 11px;font-weight:550}.switch button.on{background:white;box-shadow:0 1px 4px #143e3126;color:#14584f}.tools label{display:flex;align-items:center;gap:5px}.tools input{accent-color:var(--teal);width:16px;height:16px}.chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.chips canvas{display:block;width:100%;aspect-ratio:1;border-radius:7px;background:#344c41}.chips figcaption{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;font-size:12px;color:var(--muted);margin-top:5px}.chips strong{color:var(--ink);font-size:13px}
+#legend{font-size:12px;color:var(--muted);margin-top:10px}.key{display:inline-block;vertical-align:middle;height:11px;width:11px;border-radius:3px;margin-right:4px}.rule{height:1px;background:var(--line);margin:15px 0}.decision{display:grid;grid-template-columns:minmax(180px,1fr) minmax(180px,1.5fr) auto;gap:10px;align-items:end;margin-top:9px}.decision label{font-size:12px;font-weight:600}.decision select,.decision input{display:block;width:100%;margin-top:4px;font:14px/1.5 system-ui;height:38px}.decision button{background:var(--teal);border-color:var(--teal);color:white;font-weight:620;height:38px}.notice{margin-top:9px;font-size:12px;color:var(--muted)}#status{color:var(--teal);font-weight:650}#paths{overflow-wrap:anywhere}.notes{margin-top:16px}.notes p{margin-top:8px}.notes table{width:100%;border-collapse:collapse;margin:11px 0;font-size:13px;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:8px;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left}th{font-size:12px;font-weight:600;color:var(--muted)}tr:nth-child(2){background:#eef7f2}summary{cursor:pointer;font-weight:650}footer{margin-top:20px;padding:17px 0 25px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}footer a{margin-right:8px}#file{display:none}
+@media(max-width:990px){.layout{grid-template-columns:225px minmax(0,1fr)}.decision{grid-template-columns:1fr 1fr}.decision button{grid-column:span 2}.metrics{gap:13px}.metrics div{padding-left:12px}.intro{gap:18px}.wrap{padding-inline:16px}.main>.panel{padding:14px}.chips{gap:6px}}
+@media(max-width:780px){.wrap{padding-inline:12px}.layout{display:flex;flex-direction:column}.side{order:2;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:12px}.queue{max-height:200px}.queue button span:nth-child(2){display:none}.queue button{grid-template-columns:1fr 1fr}.main{width:100%}.bar{flex-wrap:wrap}.bar .actions{gap:6px}.intro{padding:16px 2px;gap:14px}.metrics{width:100%;justify-content:space-between;gap:6px}.metrics div{padding-left:9px}.metrics strong{font-size:19px}.metrics small{font-size:11px}.chips strong,.chips figcaption{font-size:11px;line-height:1.3}.main>.panel{padding:12px}.switch button{padding:6px 8px}.decision{grid-template-columns:1fr}.decision button{grid-column:auto}.tools{gap:6px}.notes table{font-size:12px}.notes td,.notes th{padding:5px 3px}.callout{font-size:13px}.tags{gap:7px}.bar button{padding:6px 9px}.side{padding:10px}.side select{max-width:100%}.side>div{min-width:0}.nav{gap:5px}.nav button{padding:4px 9px}}
+
+#place{font-size:14px;font-weight:600;margin-top:10px;max-width:100%}
+#col{min-width:0}.bar .actions{gap:6px}.bar #brief{background:var(--lime);color:#133d30;font-weight:650}.bar #save{background:#18463f;color:white;border-color:#49706b;font-weight:400}
+#draw{margin:6px 0 8px;width:100%;font-size:13px;font-weight:650;color:var(--teal)}
+#sort{margin-top:6px}#totals{margin-top:6px}.queue{max-height:238px}
+#ml{border:1px solid #d1dfdf;background:#f1f7f5;border-radius:6px;padding:3px 8px;color:#245b54;font-size:12px;font-weight:650}
+#paths{font-size:13px;max-height:65px;overflow-y:auto}.callout{margin-block:10px}.main>.panel{padding:17px}
+#map{aspect-ratio:auto}#legend{gap:5px 13px}#empty{margin-bottom:12px}
+dialog{border:1px solid var(--line);border-radius:14px;max-width:min(94vw,690px);background:white;color:var(--ink);padding:20px}
+dialog::backdrop{background:#112c29b5}#areaMap{display:block;margin:12px auto;max-width:100%;max-height:52vh;cursor:crosshair;touch-action:none;border-radius:6px}
+#rectText{margin:7px 0;color:#355f56}#aoiSave{background:var(--teal);color:white}
+#scoreToggle{font-size:12px}#barline{height:4px;border-radius:4px;background:#e8f0ec;margin:6px 0}#progress{background:#087d6a;height:100%;border-radius:4px}
+th,td{padding:6px 4px}#table button{font-size:12px;padding:4px 6px}#table tr.active{background:#e5f5ec}#table tr:not(.active){background:transparent}
+.footnote{margin-top:10px;font-size:12px;color:var(--muted)}
+[hidden]{display:none!important}#pathkey{font-size:12px}
+@media(max-width:780px){.side{order:2}.main>.panel{padding:12px}.bar .actions{width:100%}.bar button{font-size:12px;padding:6px 8px}.intro{gap:12px}.metrics small{font-size:10px}.side .queue{max-height:205px}.chips figcaption span{font-size:10px}.side select{font-size:12px;padding:6px}#ml{font-size:11px}.notes td,.notes th{padding:5px 2px}#table button{font-size:11px}}
+</style>
+<header><div class="wrap bar">
+<div class="brand"><svg width="35" height="33" viewBox="0 0 35 33" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m17 2 15 8-15 8L2 10Z" fill="#cdf376" fill-opacity=".22"/><path d="m2 16 15 8 15-8M2 22l15 8 15-8"/><path d="m11 10 6 3 6-3-6-3Z" fill="currentColor"/></svg>Built-up Change Review</div>
+<div class="actions"><button id="lang">中文</button><button id="read"></button><input type="file" id="file" accept=".json"><button id="save"></button><button id="csv">↓ CSV</button><button id="geo">↓ GeoJSON</button><button id="brief"></button></div>
+</div></header>
+<div class="wrap">
+<section class="row intro"><div id="col"><div class="cap" id="top"></div><h1 id="title"></h1><select id="place" aria-label="Dataset"></select></div><div class="metrics" id="metrics"></div></section>
+<div class="layout">
+<aside class="panel side">
+<div><h3 id="overview"></h3><div class="map"><canvas width="800" height="800" id="map"></canvas><span><b id="width"></b></span></div><button id="draw"></button><p class="muted" id="tip"></p></div>
+<div><h3 id="listtitle"></h3><select id="filter" aria-label="Filter queue"></select><select id="sort" aria-label="Order"></select><div id="totals" class="muted"></div><div id="queue" class="queue"></div></div></aside>
+<main class="main">
+<section class="panel"><h2 id="empty" hidden></h2><div id="detail">
+<div class="row"><div><div class="tags"><strong class="mono" id="id"></strong><span class="flag" id="flag"></span><strong id="area"></strong><span id="ml"></span></div><div class="muted" id="coords"></div></div>
+<div class="actions nav"><button id="prev" aria-label="Previous">←</button><small id="index"></small><button id="next" aria-label="Next">→</button></div></div>
+<div id="callout" class="callout"><strong id="message"></strong><div id="paths"></div></div>
+<div class="row tools"><div class="switch"><button id="rgb">Sentinel-2</button><button id="classes">NLCD</button></div><div class="actions"><label><input type="checkbox" id="outline" checked><span id="edgeLabel"></span></label><select id="zoom" aria-label="View width"><option value="16">480 m</option><option value="8">240 m</option><option value="32">960 m</option></select></div></div>
+<div class="chips" id="chips"></div><div id="legend" class="tags"></div>
+<div class="rule"></div>
+<div class="row"><h3 id="review"></h3><small id="count"></small></div>
+<div id="barline"><div id="progress"></div></div><div class="decision"><label><span id="decisionLabel"></span><select id="action"></select></label>
+<label><span id="reasonLabel"></span><input id="note" maxlength="240"></label><button id="advance"></button></div>
+</div><p class="notice"><span id="status" role="status"></span> <span id="hint"></span></p>
+</section>
+<section class="panel notes"><h2 id="compare"></h2>
+<table id="table"></table><p id="scope"></p><p id="modelText" class="footnote"></p>
+<div class="rule"></div>
+<details><summary id="more"></summary><p id="explain"></p><p id="methods" class="muted"></p><p class="muted" id="run"></p></details></section>
+</main>
+</div>
+<footer><span id="credits"></span> <span id="links"></span></footer></div>
+<dialog id="modal"><div class="row"><h2 id="aoiHead"></h2><button id="close" aria-label="Close">×</button></div>
+<p id="aoiText" class="muted"></p><canvas id="areaMap"></canvas><div id="rectText"></div><div class="row"><button id="reset"></button><button id="aoiSave">↓ AOI.geojson</button></div></dialog>
+<script>
+'use strict';
+const cases=__BCR_DATA__;
+const el=id=>document.getElementById(id),set=(id,txt)=>el(id).textContent=txt;
+let zh=navigator.language.startsWith('zh'),t=(en,cn)=>zh?cn:en;
+const edits=cases.map(()=>({})),dirty=new Set();
+let index=0,D,m,S,H,W,order,view,r,layers,mode,rectangle;
+const actions=['pending','follow_up','routine','unresolved'];
+const state=o=>edits[index][o.patch_id]||{action:'pending',note:''};
+const area=n=>Number(n.toFixed(5)).toLocaleString(zh?'zh-CN':'en-US',{maximumFractionDigits:5});
+const flag=f=>({MIXED:t('Mixed','混合'),REVERSED:t('Reversed','转回'),NO_FOLLOWUP:t('Missing','缺测'),REPEATED:t('Repeated','持续')})[f];
+const place=a=>zh?({Austin:'奥斯汀',Aurora:'奥罗拉'}[a]||a):a;
+const dataset=c=>place(c.m.name)+'  ·  '+c.m.years.join(' / ')+'  ·  '+c.m.meta.kind+'  '+c.m.targets.join(', ');
+const options=(id,values,labels,v)=>el(id).replaceChildren(...values.map((key,i)=>new Option(labels[i],key,false,String(v)===String(key))));
+function init(k){
+  index=k;D=cases[k];m=D.m;S=m.summary;[H,W]=m.shape;
+  mode=D.photos.length?0:1;order=D.rows.slice();view=[];r=null;
+  layers=[D.photos,D.grids].map(arr=>arr.map(src=>{const img=new Image();img.src=src;return img}));
+  const current=D;
+  localize(true);
+  Promise.all(layers.flat().map(img=>img.decode())).then(()=>{if(D===current)paint()}).catch(()=>set('status',t('Missing imagery','影像不可用')));
+}
+function localize(initial){
+  document.documentElement.lang=zh?'zh-CN':'en';
+  const texts={lang:['中文','English'],read:['Load','载入'],save:['↓ Progress','↓ 保存进度'],brief:['↓ English brief','↓ 英文报告'],overview:['Study area','研究范围'],draw:['Draw a new AOI','框选新研究区'],tip:['Pick a marker to inspect a patch.','点选位置查看对应斑块。'],edgeLabel:['Outline','轮廓'],review:['Analyst decision','人工复核'],decisionLabel:['Next action','下一步'],reasonLabel:['Reason or source','理由或来源'],advance:['Next unassigned →','下一条未分配 →'],hint:['Save progress separately for each dataset before closing. CSV and GeoJSON include all patches in this run.','关闭前请分案例保存进度。CSV 与 GeoJSON 导出当前分析的全部斑块。'],compare:['Screening results','筛查结果'],more:['Method and evidence limits','方法与证据边界'],empty:['No matching patches','没有匹配的斑块'],aoiHead:['Choose a smaller study area','框选更小的研究区'],aoiText:['Drag a rectangle. Download the boundary and use it with the notebook or CLI to recalculate patches. This view keeps the original totals.','拖动框选，下载边界后交给笔记本或命令行重新计算斑块。此页面上的统计保留原始范围。'],reset:['Full extent','完整范围']};
+  for(const [id,p] of Object.entries(texts))set(id,t(...p));
+  set('top','FIELD REVIEW    /    1.0    ·    '+m.meta.kind+'    ·    '+m.resolution+' m');set('title',place(m.name)+'  /  '+m.years[0]+'–'+m.years[2]);
+  set('credits',m.meta.credit);set('width',area(W*m.resolution/1000)+' × '+area(H*m.resolution/1000)+' km · N ↑');
+  options('place',cases.map((c,i)=>i),cases.map(dataset),index);el('place').disabled=cases.length===1;
+  const f=initial?'all':el('filter').value,sort=initial?'issue':el('sort').value,z=initial?16:el('zoom').value;
+  options('filter',['all','flag','large','single','pending','done'],t(['All patches','Exceptions','2+ pixels','Single pixel','Unassigned','Assigned'],['全部斑块','优先核查','至少两个像元','单像元','未分配','已分配']),f);
+  const sorts=['issue','size','id'],sortText=t(['Exceptions first','Largest first','Patch ID'],['异常优先','面积优先','斑块编号']);
+  if(m.meta.model){sorts.push('cnn');sortText.push(t('CNN score ↓','模型得分降序'))}
+  options('sort',sorts,sortText,sort);
+  options('zoom',[8,16,32,64,0],[8,16,32,64].map(n=>area(n*m.resolution)+' m').concat(t('Fit patch','适配斑块')),z);
+  el('note').placeholder=t('Optional · 240 characters','可选，最多 240 字');
+  el('rgb').disabled=!D.photos.length;set('classes',m.meta.kind==='NLCD'?'NLCD':t('Labels','分类图'));
+  el('metrics').innerHTML=[[S.patches,t('Candidates','候选斑块')],[area(S.area_ha)+' ha',t('Gross entries','候选转入面积')],[S.singles,t('Single pixel','单像元')],[S.patches-S.flags.REPEATED,t('Exceptions','异常斑块')]].map(([a,b])=>'<div><strong>'+a+'</strong><small>'+b+'</small></div>').join('');
+  const table=el('table');table.innerHTML='<tr>'+t(['Entry years','Target','Patches','Area (ha)','Reverted px'],['转入时段','目标类','斑块数','面积 (ha)','转回像元']).map(v=>'<th>'+v+'</th>').join('')+'</tr>';
+  for(let i=0;i<cases.length;i++){
+    const info=cases[i].m;if(info.name!==m.name)continue;
+    const tr=table.insertRow();if(i===index)tr.className='active';
+    const button=document.createElement('button');button.textContent=info.years.slice(0,2).join('–');button.onclick=()=>init(i);tr.insertCell().append(button);
+    for(const v of [info.targets.join(', '),info.summary.patches,area(info.summary.area_ha),info.summary.reversed_px])tr.insertCell().textContent=v;
+  }
+  set('scope',t('Dropping single pixels removes '+area(S.cell_ha*S.singles)+' ha from the review queue. Net change in mapped classes is '+area(S.net_ha)+' ha. Verify construction against independent evidence.','剔除单像元后，队列将遗漏 '+area(S.cell_ha*S.singles)+' 公顷。地图分类净变化为 '+area(S.net_ha)+' 公顷。实际建设情况需要独立证据核实。'));
+  set('modelText',m.meta.model?t('CNN scores rank two-date RGB patterns. They are uncalibrated and never change boundaries. Gaps in usable imagery have no score.','CNN 根据两期真彩色影像排序。分值未经概率校准，不影响边界和面积。无有效影像的像元不参与评分。'):t('The experimental RGB model is limited to the two primary NLCD examples.','实验模型仅应用于两个 NLCD 主案例。'));
+  set('explain',m.meta.kind==='NLCD'?t('21 developed open space · 22–24 low to high intensity development · 52 shrub · 71 grass · 81 pasture/hay · 82 crops · 90/95 wetlands. The third map shares the same product family. Versions in order ','21 开发开放空间 · 22–24 低至高强度开发用地 · 52 灌木 · 71 草地 · 81 牧草地 · 82 耕地 · 90/95 湿地。第三年为同源分类。依次采用 ')+m.meta.versions.join(' / '):(m.meta.method||t('Local class transitions. Confirm the supplied legend.','本地分类变化，请核查输入图例。')));
+  set('methods',t('Four-connected cells. Valid first pair ','四邻域成斑。前两期有效像元 ')+S.valid_pair+t(' · excluded ',' · 排除 ')+S.excluded_pair+t(' · follow-up gaps ',' · 后续缺测 ')+S.unknown_px+' · EPSG:'+m.epsg);
+  set('run',m.run_id);el('links').replaceChildren();
+  if(m.meta.source)for(const img of m.meta.source.imagery)if(m.meta.dates.includes(img.date.slice(0,10))){
+    const a=document.createElement('a');a.href=img.stac;a.target='_blank';a.rel='noopener';a.textContent=img.date.slice(0,10);el('links').append(a)}
+  set('status','');reorder(!initial);chips();
+}
+function reorder(keep=false){
+  const sort=el('sort').value,filter=el('filter').value;
+  const rank=o=>o.unknown_px?2:o.reversed_px?1:0;
+  order.sort((a,b)=>(sort==='issue'?rank(b)-rank(a):sort==='cnn'?(b.cnn_score??-1)-(a.cnn_score??-1):0)||(sort==='id'?0:b.pixels-a.pixels)||a.patch_id.localeCompare(b.patch_id,undefined,{numeric:true}));
+  view=order.filter(o=>({all:true,large:o.pixels>1,single:o.pixels===1,flag:o.flag!=='REPEATED',pending:state(o).action==='pending',done:state(o).action!=='pending'})[filter]);
+  select(keep&&view.includes(r)?r:view[0])
+}
+function queue(scroll){
+  const q=el('queue');q.replaceChildren();
+  for(const o of view){
+    const b=document.createElement('button');b.setAttribute('aria-current',String(o===r));
+    const a=document.createElement('strong'),f=document.createElement('b'),z=document.createElement('span');
+    a.textContent=o.patch_id;f.textContent=state(o).action!=='pending'?'✓ '+t('Set','已分配'):el('sort').value==='cnn'?(o.cnn_score??'—'):o.flag==='REPEATED'?o.pixels+' px':flag(o.flag);
+    if(o.flag!=='REPEATED')f.className='warn';z.textContent=area(o.area_ha)+' ha';b.append(a,f,z);b.onclick=()=>select(o);q.append(b)
+  }
+  const btn=q.querySelector('[aria-current=true]');if(scroll&&btn)q.scrollTop=Math.max(0,btn.offsetTop-q.firstElementChild.offsetTop-q.clientHeight/3);
+  const i=view.indexOf(r);set('index',(i+1)+' / '+view.length);el('prev').disabled=i<=0;el('next').disabled=i>=view.length-1;
+  const count=order.filter(o=>state(o).action!=='pending').length;
+  set('count',count+' / '+S.patches+t(' assigned',' 已分配'));el('progress').style.width=(100*count/Math.max(1,S.patches))+'%';
+  set('listtitle',t('Review queue','复核队列')+'  ·  '+view.length);
+  set('totals',area(view.reduce((sum,o)=>sum+o.area_ha,0))+' ha'+t(' in view',' 当前队列面积'))
+}
+function select(o){
+  r=o;el('detail').hidden=!r;el('empty').hidden=!!r;
+  if(r){
+    const mixed=r.flag!=='REPEATED';
+    set('id',r.patch_id);set('area',area(r.area_ha)+' ha');set('flag',flag(r.flag));
+    el('flag').className='flag'+(mixed?' warn':'');set('coords',r.lat.toFixed(5)+', '+r.lon.toFixed(5)+'   ·   '+r.pixels+' px'+(r.edge?t(' · AOI edge',' · 触及边界'):''));
+    el('ml').hidden=!m.meta.model;set('ml','CNN  '+(r.cnn_score==null?'—':r.cnn_score.toFixed(3))+' · '+r.scored_px+'/'+r.pixels+' px');
+    el('callout').className='callout'+(mixed?' mix':'');
+    set('message',m.years[2]+'   /   '+r.repeated_px+t(' repeated',' 持续')+'   ·   '+r.reversed_px+t(' reversed',' 转回')+'   ·   '+r.unknown_px+t(' unknown',' 缺测'));
+    set('paths',r.transitions.replaceAll('>',' → '));
+    options('action',actions,t(['Unassigned','Inspect further','Routine review','Insufficient evidence'],['未分配','重点复核','常规复核','证据不足']),state(r).action);
+    el('note').value=state(r).note
+  }
+  queue(true);paint()
+}
+function chips(){
+  el('rgb').className=mode?'':'on';el('classes').className=mode?'on':'';
+  el('chips').replaceChildren();
+  for(let j=0;j<3;j++){
+    const f=document.createElement('figure'),c=document.createElement('canvas'),cap=document.createElement('figcaption'),title=document.createElement('strong'),date=document.createElement('span');
+    c.width=c.height=600;c.id='chip'+j;title.textContent=t(['Before','Candidate','Follow-up'],['变化前','候选年份','后续年份'])[j];
+    date.textContent=mode?m.years[j]:m.meta.dates[j];cap.append(title,date);f.append(c,cap);el('chips').append(f)
+  }
+  const code=m.meta.kind==='NLCD';
+  const labels=code?['21','22','23','24',t('Other','其他'),t('Gap','缺测')]:[t('Target','目标类'),t('Other','其他'),t('Gap','缺测')];
+  const colors=code?['#73a078','#ffcd7f','#f08946','#c83e30','#264345','#abb8c1']:['#f8ac55','#264345','#abb8c1'];
+  el('legend').innerHTML=mode?labels.map((v,i)=>'<span><i class="key" style="background:'+colors[i]+'"></i>'+v+'</span>').join(''):t('Sentinel-2 · Cyan marks the entry footprint. Compare dates before assigning an action.','Sentinel-2 · 青色轮廓标出转入范围，请先对比影像日期。');
+  paint()
+}
+function paint(){
+  const img=layers[D.photos.length?0:1][1],canvas=el('map');
+  if(!img?.naturalWidth)return;
+  canvas.width=Math.round(900*W/Math.max(W,H))||1;canvas.height=Math.round(900*H/Math.max(W,H))||1;
+  const c=canvas.getContext('2d'),width=canvas.width,height=canvas.height;
+  c.drawImage(img,0,0,width,height);c.fillStyle='#071c2033';c.fillRect(0,0,width,height);
+  for(const o of r?[...view,r]:view){
+    const [x,y]=D.details[o.patch_id].point;
+    c.beginPath();c.arc(x/W*width,y/H*height,r===o?16:6,0,Math.PI*2);
+    c.fillStyle=o===r?'#ff8140':o.flag==='REPEATED'?'#daff7f':'#ffa44f';c.fill();c.strokeStyle=o===r?'white':'#0d3832';c.lineWidth=o===r?5:2;c.stroke();
+  }
+  if(!r)return;
+  const detail=D.details[r.patch_id], [l,top,right,bot]=detail.bounds;
+  const n=Math.max(+el('zoom').value||8,right-l+4,bot-top+4);
+  const offset=(center,size)=>size<n?(size-n)/2:Math.max(0,Math.min(size-n,center-n/2));
+  const x=offset((l+right)/2,W),y=offset((top+bot)/2,H),size=600/n;
+  for(let j=0;j<3;j++){
+    const pic=layers[mode][j],chip=el('chip'+j);if(!pic?.naturalWidth||!chip)continue;
+    const ctx=chip.getContext('2d');ctx.fillStyle='#263c40';ctx.fillRect(0,0,600,600);ctx.imageSmoothingEnabled=false;
+    ctx.drawImage(pic,-x*size,-y*size,W*size,H*size);
+    if(el('outline').checked){
+      ctx.beginPath();
+      for(const ring of detail.rings)ring.forEach(([i,k],idx)=>ctx[idx===0?'moveTo':'lineTo']((i-x)*size,(k-y)*size));
+      ctx.strokeStyle='#052829cf';ctx.lineWidth=8;ctx.stroke();ctx.strokeStyle='#49ffff';ctx.lineWidth=4;ctx.stroke()
+    }
+    const cells=Math.max(1,Math.round(n/6)),length=cells*size;
+    ctx.fillStyle='#0b2326b8';ctx.fillRect(16,538,Math.max(120,length+24),49);ctx.fillStyle='white';ctx.fillRect(28,574,length,4);ctx.font='22px system-ui';ctx.fillText(area(cells*m.resolution)+' m',28,564)
+  }
+}
+function edit(){
+  dirty.add(index);edits[index][r.patch_id]={action:el('action').value,note:el('note').value};
+  set('status',t('Edited.','已修改。'));
+  if(['pending','done'].includes(el('filter').value)){el('filter').value='all';reorder(true)}else queue(true)
+}
+el('action').onchange=edit;el('note').oninput=edit;
+el('prev').onclick=()=>select(view[view.indexOf(r)-1]);el('next').onclick=()=>select(view[view.indexOf(r)+1]);
+el('advance').onclick=()=>{
+  const i=order.indexOf(r),next=[...order.slice(i+1),...order.slice(0,i+1)].find(o=>state(o).action==='pending');
+  if(!next){set('status',t('All assigned.','已全部分配。'));return}
+  el('filter').value='all';view=order.slice();select(next)
+};
+el('sort').onchange=el('filter').onchange=()=>reorder(false);
+el('lang').onclick=()=>{zh=!zh;localize(false)};el('place').onchange=()=>init(+el('place').value);
+el('rgb').onclick=()=>{mode=0;chips()};el('classes').onclick=()=>{mode=1;chips()};
+el('outline').onchange=el('zoom').onchange=paint;
+el('map').onclick=e=>{
+  if(!view.length)return;const box=e.target.getBoundingClientRect(),x=(e.clientX-box.left)*W/box.width,y=(e.clientY-box.top)*H/box.height;
+  const dist=o=>{let [u,v]=D.details[o.patch_id].point;return Math.hypot(x-u,y-v)};
+  select(view.slice().sort((a,b)=>dist(a)-dist(b))[0])
+};
+function download(name,data,mime){
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:mime}));a.download=m.run_id+'-'+name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
+}
+el('save').onclick=()=>{download('review.json',JSON.stringify({schema:1,run_id:m.run_id,decisions:edits[index]},null,2),'application/json');dirty.delete(index);set('status',t('Progress download requested.','已请求下载复核进度。'))};
+function safe(v){let s=String(v??'');if(typeof v==='string'&&/^[\s\u0000-\u001f]*[=+@\-]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"'}
+function properties(o){return {...o,...state(o),years:m.years.join(' | '),targets:m.targets.join(' | '),reference_dates:(m.meta.dates||[]).join(' | ')}}
+el('csv').onclick=()=>{
+  const keys='patch_id run_id flag pixels area_ha repeated_px reversed_px unknown_px t2_valid_pct lon lat transitions edge cnn_score scored_px action note years targets reference_dates'.split(' ');
+  const lines=[keys,...D.rows.map(o=>{const p=properties(o);return keys.map(k=>p[k])})];
+  download('review.csv','\ufeff'+lines.map(row=>row.map(safe).join(',')).join('\r\n'),'text/csv;charset=utf-8')
+};
+el('geo').onclick=()=>download('review.geojson',JSON.stringify({type:'FeatureCollection',features:D.rows.map(o=>({type:'Feature',properties:properties(o),geometry:D.details[o.patch_id].geometry}))}),'application/geo+json');
+const escapeHTML=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+el('brief').onclick=()=>{
+  const log=D.rows.filter(o=>state(o).action!=='pending'||state(o).note);
+  const ledger=log.length?'<section class="ledger"><h2>Analyst notes · '+log.length+' of '+D.rows.length+' patches</h2><p>Actions reflect reviewer judgement. The candidate geometry is unchanged.</p><table><tr><th>Patch</th><th>Action</th><th>Notes</th></tr>'+log.map(o=>'<tr><td>'+o.patch_id+'</td><td>'+state(o).action.replaceAll('_',' ')+'</td><td>'+escapeHTML(state(o).note)+'</td></tr>').join('')+'</table></section>':'';
+  download('brief.html',D.report.replace('<!--REVIEW_LEDGER-->',()=>ledger),'text/html;charset=utf-8')
+};
+el('read').onclick=()=>el('file').click();
+el('file').onchange=async e=>{
+  try{
+    const f=e.target.files[0];if(!f)return;if(f.size>1800000)throw Error();
+    const obj=JSON.parse(await f.text());if(obj.schema!==1||obj.run_id!==m.run_id||!obj.decisions||typeof obj.decisions!=='object'||Array.isArray(obj.decisions))throw Error();
+    const proposed={};for(const [id,v] of Object.entries(obj.decisions)){
+      if(!D.rows.some(o=>o.patch_id===id)||!v||!actions.includes(v.action)||typeof v.note!=='string'||v.note.length>240||/[\r\n]/.test(v.note))throw Error();
+      proposed[id]={action:v.action,note:v.note};
+    }
+    if(dirty.has(index)&&!confirm(t('Replace unsaved decisions?','替换未保存的记录？')))return;
+    edits[index]=proposed;dirty.delete(index);el('filter').value='all';reorder(true);set('status',t('Loaded.','已载入。'))
+  }catch{set('status',t('Rejected invalid file or different run.','文件无效或属于其他运行。'))}finally{el('file').value=''}
+};
+function lonlat(x,y){
+  const u=x/W*32,v=y/H*32,l=Math.min(31,Math.floor(u)),a=Math.min(31,Math.floor(v)),i=u-l,j=v-a;
+  return [0,1].map(k=>+((D.mesh[a][l][k]*(1-i)+D.mesh[a][l+1][k]*i)*(1-j)+(D.mesh[a+1][l][k]*(1-i)+D.mesh[a+1][l+1][k]*i)*j).toFixed(8))
+}
+const aoi=el('areaMap');
+function resetArea(){rectangle=[0,0,W,H];drawArea()}
+function drawArea(){
+  const c=aoi.getContext('2d'),[l,b,x,y]=rectangle;
+  const sx=aoi.width/W,sy=aoi.height/H;
+  c.drawImage(layers[D.photos.length?0:1][1],0,0,aoi.width,aoi.height);
+  c.beginPath();c.rect(0,0,aoi.width,aoi.height);c.rect(l*sx,b*sy,(x-l)*sx,(y-b)*sy);c.fillStyle='#0a212ac0';c.fill('evenodd');
+  c.strokeStyle='#ccff78';c.lineWidth=4;c.strokeRect(l*sx,b*sy,(x-l)*sx,(y-b)*sy);
+  set('rectText',area((x-l)*m.resolution)+' × '+area((y-b)*m.resolution)+' m   ·   '+area((x-l)*(y-b)*S.cell_ha)+' ha');
+  el('aoiSave').disabled=l===x||b===y
+}
+el('draw').onclick=()=>{
+  const k=580/Math.max(W,H);aoi.width=Math.max(1,Math.round(W*k));aoi.height=Math.max(1,Math.round(H*k));resetArea();el('modal').showModal()
+};
+let origin=null;
+function locationOnMap(e){
+  const b=aoi.getBoundingClientRect();
+  return [Math.min(W,Math.max(0,Math.round((e.clientX-b.left)*W/b.width))),Math.min(H,Math.max(0,Math.round((e.clientY-b.top)*H/b.height)))]
+}
+aoi.onpointerdown=e=>{origin=locationOnMap(e);aoi.setPointerCapture(e.pointerId)};
+aoi.onpointermove=e=>{if(origin){const [x,y]=locationOnMap(e);rectangle=[Math.min(origin[0],x),Math.min(origin[1],y),Math.max(origin[0],x),Math.max(origin[1],y)];drawArea()}};
+aoi.onpointerup=e=>{aoi.onpointermove(e);origin=null};aoi.onpointercancel=()=>{origin=null};
+el('reset').onclick=resetArea;el('close').onclick=()=>el('modal').close();
+el('aoiSave').onclick=()=>{
+  const [l,b,x,y]=rectangle,xy=[[l,b],[x,b],[x,y],[l,y],[l,b]],ring=[];
+  for(let j=0;j<4;j++)for(let i=0;i<16;i++){const a=xy[j],c=xy[j+1];ring.push(lonlat(a[0]+(c[0]-a[0])*i/16,a[1]+(c[1]-a[1])*i/16))}
+  ring.push(ring[0]);ring.reverse();
+  download('AOI.geojson',JSON.stringify({type:'Feature',properties:{source_run:m.run_id},geometry:{type:'Polygon',coordinates:[ring]}}),'application/geo+json')
+};
+window.addEventListener('beforeunload',e=>{if(dirty.size){e.preventDefault();e.returnValue=''}});
+init(0);
+</script>
+</html>

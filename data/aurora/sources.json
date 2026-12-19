@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "acquired": "2026-12-18",
+  "citation": "U.S. Geological Survey, 2024, Annual NLCD Collection 1 Science Products, U.S. Geological Survey data release, https://doi.org/10.5066/P94UXNTS",
+  "sentinel": "Contains modified Copernicus Sentinel data (2022, 2023, 2024).",
+  "nlcd": [
+    {
+      "year": 2022,
+      "name": "Annual_NLCD_LndCov_2022_CU_C1V0",
+      "version": "Annual NLCD Collection 1.0: 1985 - 2023",
+      "object_id": 38,
+      "url": "https://di-nlcd.img.arcgis.com/arcgis/rest/services/USA_NLCD_Annual_LandCover/ImageServer/exportImage?bbox=-738855%2C1896555%2C-732855%2C1902555&size=200%2C200&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B38%5D%7D&renderingRule=%7B%22rasterFunction%22%3A%22None%22%7D&f=image",
+      "file": "2022.tif"
+    },
+    {
+      "year": 2023,
+      "name": "Annual_NLCD_LndCov_2023_CU_C1V0",
+      "version": "Annual NLCD Collection 1.0: 1985 - 2023",
+      "object_id": 39,
+      "url": "https://di-nlcd.img.arcgis.com/arcgis/rest/services/USA_NLCD_Annual_LandCover/ImageServer/exportImage?bbox=-738855%2C1896555%2C-732855%2C1902555&size=200%2C200&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B39%5D%7D&renderingRule=%7B%22rasterFunction%22%3A%22None%22%7D&f=image",
+      "file": "2023.tif"
+    },
+    {
+      "year": 2024,
+      "name": "Annual_NLCD_LndCov_2024_CU_C1V1",
+      "version": "Annual NLCD Collection 1.1: 2024",
+      "object_id": 40,
+      "url": "https://di-nlcd.img.arcgis.com/arcgis/rest/services/USA_NLCD_Annual_LandCover/ImageServer/exportImage?bbox=-738855%2C1896555%2C-732855%2C1902555&size=200%2C200&format=tiff&pixelType=U8&interpolation=RSP_NearestNeighbor&mosaicRule=%7B%22mosaicMethod%22%3A%22esriMosaicLockRaster%22%2C%22lockRasterIds%22%3A%5B40%5D%7D&renderingRule=%7B%22rasterFunction%22%3A%22None%22%7D&f=image",
+      "file": "2024.tif"
+    }
+  ],
+  "imagery": [
+    {
+      "item": "S2B_13TEE_20221008_0_L2A",
+      "scene": "S2B_MSIL2A_20221008T175229_N0400_R141_T13TEE_20221008T215007.SAFE",
+      "date": "2022-10-08T18:02:49.228000Z",
+      "stac": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_13TEE_20221008_0_L2A",
+      "tci": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/13/T/EE/2022/10/S2B_13TEE_20221008_0_L2A/TCI.tif",
+      "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/13/T/EE/2022/10/S2B_13TEE_20221008_0_L2A/SCL.tif",
+      "file": "2022.jpg",
+      "mask": "2022_scl.png"
+    },
+    {
+      "item": "S2A_13TEE_20231008_0_L2A",
+      "scene": "S2A_MSIL2A_20231008T175231_N0509_R141_T13TEE_20231008T233154.SAFE",
+      "date": "2023-10-08T18:02:51.212000Z",
+      "stac": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_13TEE_20231008_0_L2A",
+      "tci": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/13/T/EE/2023/10/S2A_13TEE_20231008_0_L2A/TCI.tif",
+      "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/13/T/EE/2023/10/S2A_13TEE_20231008_0_L2A/SCL.tif",
+      "file": "2023.jpg",
+      "mask": "2023_scl.png"
+    },
+    {
+      "item": "S2B_13TEE_20241007_0_L2A",
+      "scene": "S2B_MSIL2A_20241007T175129_N0511_R141_T13TEE_20241007T213533.SAFE",
+      "date": "2024-10-07T18:02:51.110000Z",
+      "stac": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_13TEE_20241007_0_L2A",
+      "tci": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/13/T/EE/2024/10/S2B_13TEE_20241007_0_L2A/TCI.tif",
+      "scl": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/13/T/EE/2024/10/S2B_13TEE_20241007_0_L2A/SCL.tif",
+      "file": "2024.jpg",
+      "mask": "2024_scl.png"
+    }
+  ],
+  "checksums": {
+    "2022.jpg": "36ca5abe12bcf0c19655a3a754afeea7daca2921235e5deb3ae5da56201debe2",
+    "2022.tif": "ffdca177d6cfd721a589026c4fc1f6bc39e360378d2dcee50c66d9d0c6a09978",
+    "2022_scl.png": "d2baebf2a7fdd2b27a73b5f91a8975e8dc43f54f2f7c82caecda7e545b823be9",
+    "2023.jpg": "eef9e0e66ec4df7d7deac8f3a69eed8dcaaea58318b37071dfe0106ee259e8b5",
+    "2023.tif": "f0da70cc7aed881e310d2c51c6b8868a845491f9ff9cfc6b02d89cb89e92adb8",
+    "2023_scl.png": "356b95e6f7da1890cf42b466fb26b880a897ceb1633edeeb0712fe52bd1e7875",
+    "2024.jpg": "be38c0d0d9a6b0edbd2b2a91f83eb348b7e2bbfd645f56e12dbb181ac93b5dd9",
+    "2024.tif": "978eed574e18bc6c8d5f79a954cf4946ab4ae977cc5d331af0d8b9cb9e5316cb",
+    "2024_scl.png": "7b134e4c33749461218f91482723b796fff06206be70cc55826726b1b961c72c"
+  },
+  "place": "Aurora"
+}
